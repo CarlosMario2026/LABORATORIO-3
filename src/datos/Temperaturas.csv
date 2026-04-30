@@ -1,56 +1,3651 @@
-Ciudad,Fecha,Temperatura
-Bogotá,01/01/2023,17.3
-Bogotá,02/01/2023,16.8
-Bogotá,03/01/2023,18.1
-Bogotá,04/01/2023,17.5
-Bogotá,05/01/2023,16.9
-Medellín,01/01/2023,22.5
-Medellín,02/01/2023,23.1
-Medellín,03/01/2023,22.8
-Medellín,04/01/2023,24.0
-Medellín,05/01/2023,23.5
-Cali,01/01/2023,26.4
-Cali,02/01/2023,27.0
-Cali,03/01/2023,26.8
-Cali,04/01/2023,27.5
-Cali,05/01/2023,28.0
-Barranquilla,01/01/2023,30.2
-Barranquilla,02/01/2023,31.0
-Barranquilla,03/01/2023,30.8
-Barranquilla,04/01/2023,31.5
-Barranquilla,05/01/2023,32.0
-Cartagena,01/01/2023,29.8
-Cartagena,02/01/2023,30.5
-Cartagena,03/01/2023,30.2
-Cartagena,04/01/2023,31.0
-Cartagena,05/01/2023,31.8
-Bucaramanga,01/01/2023,24.1
-Bucaramanga,02/01/2023,25.0
-Bucaramanga,03/01/2023,24.8
-Bucaramanga,04/01/2023,25.5
-Bucaramanga,05/01/2023,26.0
-Pereira,01/01/2023,21.3
-Pereira,02/01/2023,22.0
-Pereira,03/01/2023,21.8
-Pereira,04/01/2023,22.5
-Pereira,05/01/2023,23.0
-Manizales,01/01/2023,19.5
-Manizales,02/01/2023,20.2
-Manizales,03/01/2023,19.8
-Manizales,04/01/2023,20.5
-Manizales,05/01/2023,21.0
-Santa Marta,01/01/2023,31.5
-Santa Marta,02/01/2023,32.1
-Santa Marta,03/01/2023,31.8
-Santa Marta,04/01/2023,32.5
-Santa Marta,05/01/2023,33.0
-Cúcuta,01/01/2023,28.4
-Cúcuta,02/01/2023,29.0
-Cúcuta,03/01/2023,28.8
-Cúcuta,04/01/2023,29.5
-Cúcuta,05/01/2023,30.0
-Ibagué,01/01/2023,25.3
-Ibagué,02/01/2023,26.0
-Ibagué,03/01/2023,25.8
-Ibagué,04/01/2023,26.5
-Ibagué,05/01/2023,27.0
+ciudad,fecha,temperatura
+Bogota,01/01/2025,25.35
+Medellin,01/01/2025,29.64
+Cali,01/01/2025,33.58
+Barranquilla,01/01/2025,19.98
+Cartagena,01/01/2025,19.55
+Bucaramanga,01/01/2025,25.73
+Pereira,01/01/2025,32.62
+Manizales,01/01/2025,20.42
+Santa Marta,01/01/2025,24.86
+Tunja,01/01/2025,27.87
+Bogota,02/01/2025,15.66
+Medellin,02/01/2025,16.41
+Cali,02/01/2025,25.81
+Barranquilla,02/01/2025,16.46
+Cartagena,02/01/2025,23.85
+Bucaramanga,02/01/2025,22.55
+Pereira,02/01/2025,16.83
+Manizales,02/01/2025,18.28
+Santa Marta,02/01/2025,20.39
+Tunja,02/01/2025,26.36
+Bogota,03/01/2025,19.21
+Medellin,03/01/2025,27.21
+Cali,03/01/2025,18.77
+Barranquilla,03/01/2025,23.41
+Cartagena,03/01/2025,15.4
+Bucaramanga,03/01/2025,15.92
+Pereira,03/01/2025,15.52
+Manizales,03/01/2025,25.45
+Santa Marta,03/01/2025,21.04
+Tunja,03/01/2025,30.97
+Bogota,04/01/2025,26.05
+Medellin,04/01/2025,24.42
+Cali,04/01/2025,22.06
+Barranquilla,04/01/2025,24.39
+Cartagena,04/01/2025,19.95
+Bucaramanga,04/01/2025,30.64
+Pereira,04/01/2025,23.89
+Manizales,04/01/2025,34.72
+Santa Marta,04/01/2025,18.99
+Tunja,04/01/2025,22.85
+Bogota,05/01/2025,33.09
+Medellin,05/01/2025,27.43
+Cali,05/01/2025,23.26
+Barranquilla,05/01/2025,16.73
+Cartagena,05/01/2025,32.44
+Bucaramanga,05/01/2025,24.09
+Pereira,05/01/2025,32.02
+Manizales,05/01/2025,29.66
+Santa Marta,05/01/2025,15.19
+Tunja,05/01/2025,21.98
+Bogota,06/01/2025,34.08
+Medellin,06/01/2025,29.45
+Cali,06/01/2025,20.45
+Barranquilla,06/01/2025,31.57
+Cartagena,06/01/2025,15.92
+Bucaramanga,06/01/2025,33.51
+Pereira,06/01/2025,21.67
+Manizales,06/01/2025,33.43
+Santa Marta,06/01/2025,19.82
+Tunja,06/01/2025,17.45
+Bogota,07/01/2025,17.73
+Medellin,07/01/2025,26.1
+Cali,07/01/2025,34.79
+Barranquilla,07/01/2025,30.57
+Cartagena,07/01/2025,29.03
+Bucaramanga,07/01/2025,28.9
+Pereira,07/01/2025,25.06
+Manizales,07/01/2025,25.7
+Santa Marta,07/01/2025,30.51
+Tunja,07/01/2025,16.18
+Bogota,08/01/2025,23.71
+Medellin,08/01/2025,25.52
+Cali,08/01/2025,18.02
+Barranquilla,08/01/2025,26.25
+Cartagena,08/01/2025,21.25
+Bucaramanga,08/01/2025,32.77
+Pereira,08/01/2025,34.78
+Manizales,08/01/2025,28.1
+Santa Marta,08/01/2025,26.76
+Tunja,08/01/2025,26.52
+Bogota,09/01/2025,27.49
+Medellin,09/01/2025,34.78
+Cali,09/01/2025,17.58
+Barranquilla,09/01/2025,17.88
+Cartagena,09/01/2025,20.6
+Bucaramanga,09/01/2025,20.7
+Pereira,09/01/2025,18.42
+Manizales,09/01/2025,23.38
+Santa Marta,09/01/2025,31.65
+Tunja,09/01/2025,31.8
+Bogota,10/01/2025,23.18
+Medellin,10/01/2025,25.46
+Cali,10/01/2025,24.58
+Barranquilla,10/01/2025,32.44
+Cartagena,10/01/2025,27.22
+Bucaramanga,10/01/2025,27.54
+Pereira,10/01/2025,18.4
+Manizales,10/01/2025,26.32
+Santa Marta,10/01/2025,26.89
+Tunja,10/01/2025,17.52
+Bogota,11/01/2025,16.76
+Medellin,11/01/2025,18.35
+Cali,11/01/2025,20.63
+Barranquilla,11/01/2025,17.23
+Cartagena,11/01/2025,23.58
+Bucaramanga,11/01/2025,30.24
+Pereira,11/01/2025,21.87
+Manizales,11/01/2025,23.97
+Santa Marta,11/01/2025,15.04
+Tunja,11/01/2025,16.02
+Bogota,12/01/2025,17.14
+Medellin,12/01/2025,25.4
+Cali,12/01/2025,32.02
+Barranquilla,12/01/2025,29.81
+Cartagena,12/01/2025,16.13
+Bucaramanga,12/01/2025,29.06
+Pereira,12/01/2025,31.91
+Manizales,12/01/2025,15.34
+Santa Marta,12/01/2025,31.88
+Tunja,12/01/2025,21.59
+Bogota,13/01/2025,30.2
+Medellin,13/01/2025,31.71
+Cali,13/01/2025,30.92
+Barranquilla,13/01/2025,18.45
+Cartagena,13/01/2025,33.98
+Bucaramanga,13/01/2025,20.02
+Pereira,13/01/2025,32.27
+Manizales,13/01/2025,28.67
+Santa Marta,13/01/2025,33.57
+Tunja,13/01/2025,33.57
+Bogota,14/01/2025,33.56
+Medellin,14/01/2025,15.71
+Cali,14/01/2025,29.0
+Barranquilla,14/01/2025,23.83
+Cartagena,14/01/2025,33.62
+Bucaramanga,14/01/2025,26.87
+Pereira,14/01/2025,34.85
+Manizales,14/01/2025,15.17
+Santa Marta,14/01/2025,30.33
+Tunja,14/01/2025,25.67
+Bogota,15/01/2025,18.78
+Medellin,15/01/2025,34.59
+Cali,15/01/2025,27.97
+Barranquilla,15/01/2025,33.79
+Cartagena,15/01/2025,33.57
+Bucaramanga,15/01/2025,19.88
+Pereira,15/01/2025,19.33
+Manizales,15/01/2025,23.89
+Santa Marta,15/01/2025,34.26
+Tunja,15/01/2025,27.6
+Bogota,16/01/2025,28.37
+Medellin,16/01/2025,29.16
+Cali,16/01/2025,33.67
+Barranquilla,16/01/2025,15.87
+Cartagena,16/01/2025,30.12
+Bucaramanga,16/01/2025,32.35
+Pereira,16/01/2025,33.98
+Manizales,16/01/2025,20.67
+Santa Marta,16/01/2025,19.77
+Tunja,16/01/2025,30.92
+Bogota,17/01/2025,16.02
+Medellin,17/01/2025,25.29
+Cali,17/01/2025,19.65
+Barranquilla,17/01/2025,26.24
+Cartagena,17/01/2025,32.6
+Bucaramanga,17/01/2025,21.82
+Pereira,17/01/2025,21.44
+Manizales,17/01/2025,32.25
+Santa Marta,17/01/2025,19.7
+Tunja,17/01/2025,23.44
+Bogota,18/01/2025,22.07
+Medellin,18/01/2025,22.34
+Cali,18/01/2025,17.37
+Barranquilla,18/01/2025,34.76
+Cartagena,18/01/2025,29.43
+Bucaramanga,18/01/2025,29.17
+Pereira,18/01/2025,20.33
+Manizales,18/01/2025,15.96
+Santa Marta,18/01/2025,16.89
+Tunja,18/01/2025,29.64
+Bogota,19/01/2025,28.1
+Medellin,19/01/2025,18.17
+Cali,19/01/2025,29.73
+Barranquilla,19/01/2025,23.29
+Cartagena,19/01/2025,34.93
+Bucaramanga,19/01/2025,18.47
+Pereira,19/01/2025,15.98
+Manizales,19/01/2025,28.04
+Santa Marta,19/01/2025,24.19
+Tunja,19/01/2025,25.22
+Bogota,20/01/2025,15.03
+Medellin,20/01/2025,30.36
+Cali,20/01/2025,29.93
+Barranquilla,20/01/2025,18.46
+Cartagena,20/01/2025,22.28
+Bucaramanga,20/01/2025,20.91
+Pereira,20/01/2025,20.76
+Manizales,20/01/2025,22.13
+Santa Marta,20/01/2025,34.54
+Tunja,20/01/2025,34.73
+Bogota,21/01/2025,31.47
+Medellin,21/01/2025,28.43
+Cali,21/01/2025,32.9
+Barranquilla,21/01/2025,31.48
+Cartagena,21/01/2025,28.72
+Bucaramanga,21/01/2025,33.03
+Pereira,21/01/2025,29.53
+Manizales,21/01/2025,24.23
+Santa Marta,21/01/2025,20.54
+Tunja,21/01/2025,16.01
+Bogota,22/01/2025,19.28
+Medellin,22/01/2025,29.91
+Cali,22/01/2025,16.82
+Barranquilla,22/01/2025,31.97
+Cartagena,22/01/2025,20.86
+Bucaramanga,22/01/2025,30.5
+Pereira,22/01/2025,30.64
+Manizales,22/01/2025,34.85
+Santa Marta,22/01/2025,28.73
+Tunja,22/01/2025,33.7
+Bogota,23/01/2025,15.76
+Medellin,23/01/2025,22.57
+Cali,23/01/2025,27.55
+Barranquilla,23/01/2025,26.8
+Cartagena,23/01/2025,21.12
+Bucaramanga,23/01/2025,16.85
+Pereira,23/01/2025,26.04
+Manizales,23/01/2025,29.17
+Santa Marta,23/01/2025,19.77
+Tunja,23/01/2025,20.63
+Bogota,24/01/2025,20.76
+Medellin,24/01/2025,24.75
+Cali,24/01/2025,26.18
+Barranquilla,24/01/2025,26.92
+Cartagena,24/01/2025,34.31
+Bucaramanga,24/01/2025,33.28
+Pereira,24/01/2025,18.38
+Manizales,24/01/2025,24.25
+Santa Marta,24/01/2025,25.44
+Tunja,24/01/2025,15.41
+Bogota,25/01/2025,26.12
+Medellin,25/01/2025,28.2
+Cali,25/01/2025,21.06
+Barranquilla,25/01/2025,23.38
+Cartagena,25/01/2025,20.58
+Bucaramanga,25/01/2025,24.95
+Pereira,25/01/2025,16.02
+Manizales,25/01/2025,20.33
+Santa Marta,25/01/2025,26.97
+Tunja,25/01/2025,34.13
+Bogota,26/01/2025,16.43
+Medellin,26/01/2025,28.67
+Cali,26/01/2025,18.03
+Barranquilla,26/01/2025,22.82
+Cartagena,26/01/2025,15.7
+Bucaramanga,26/01/2025,25.52
+Pereira,26/01/2025,17.15
+Manizales,26/01/2025,16.31
+Santa Marta,26/01/2025,18.62
+Tunja,26/01/2025,32.72
+Bogota,27/01/2025,28.58
+Medellin,27/01/2025,23.12
+Cali,27/01/2025,24.76
+Barranquilla,27/01/2025,16.2
+Cartagena,27/01/2025,24.21
+Bucaramanga,27/01/2025,26.77
+Pereira,27/01/2025,18.17
+Manizales,27/01/2025,21.87
+Santa Marta,27/01/2025,31.66
+Tunja,27/01/2025,34.78
+Bogota,28/01/2025,15.4
+Medellin,28/01/2025,29.79
+Cali,28/01/2025,17.35
+Barranquilla,28/01/2025,15.84
+Cartagena,28/01/2025,32.32
+Bucaramanga,28/01/2025,31.06
+Pereira,28/01/2025,21.48
+Manizales,28/01/2025,32.1
+Santa Marta,28/01/2025,29.16
+Tunja,28/01/2025,27.86
+Bogota,29/01/2025,18.29
+Medellin,29/01/2025,34.16
+Cali,29/01/2025,16.88
+Barranquilla,29/01/2025,20.66
+Cartagena,29/01/2025,23.62
+Bucaramanga,29/01/2025,23.9
+Pereira,29/01/2025,32.79
+Manizales,29/01/2025,33.66
+Santa Marta,29/01/2025,21.7
+Tunja,29/01/2025,16.76
+Bogota,30/01/2025,17.15
+Medellin,30/01/2025,33.45
+Cali,30/01/2025,17.69
+Barranquilla,30/01/2025,29.25
+Cartagena,30/01/2025,21.93
+Bucaramanga,30/01/2025,20.53
+Pereira,30/01/2025,16.34
+Manizales,30/01/2025,27.7
+Santa Marta,30/01/2025,30.42
+Tunja,30/01/2025,25.69
+Bogota,31/01/2025,23.87
+Medellin,31/01/2025,28.97
+Cali,31/01/2025,18.3
+Barranquilla,31/01/2025,29.62
+Cartagena,31/01/2025,30.4
+Bucaramanga,31/01/2025,18.69
+Pereira,31/01/2025,19.24
+Manizales,31/01/2025,25.24
+Santa Marta,31/01/2025,33.19
+Tunja,31/01/2025,20.28
+Bogota,01/02/2025,25.15
+Medellin,01/02/2025,28.12
+Cali,01/02/2025,19.01
+Barranquilla,01/02/2025,33.65
+Cartagena,01/02/2025,28.92
+Bucaramanga,01/02/2025,33.69
+Pereira,01/02/2025,28.61
+Manizales,01/02/2025,34.87
+Santa Marta,01/02/2025,23.7
+Tunja,01/02/2025,15.07
+Bogota,02/02/2025,27.69
+Medellin,02/02/2025,33.33
+Cali,02/02/2025,21.59
+Barranquilla,02/02/2025,28.43
+Cartagena,02/02/2025,21.89
+Bucaramanga,02/02/2025,31.32
+Pereira,02/02/2025,26.15
+Manizales,02/02/2025,28.16
+Santa Marta,02/02/2025,19.91
+Tunja,02/02/2025,17.44
+Bogota,03/02/2025,24.48
+Medellin,03/02/2025,21.96
+Cali,03/02/2025,21.99
+Barranquilla,03/02/2025,26.13
+Cartagena,03/02/2025,18.4
+Bucaramanga,03/02/2025,18.98
+Pereira,03/02/2025,18.28
+Manizales,03/02/2025,33.0
+Santa Marta,03/02/2025,27.65
+Tunja,03/02/2025,22.76
+Bogota,04/02/2025,24.22
+Medellin,04/02/2025,22.25
+Cali,04/02/2025,18.84
+Barranquilla,04/02/2025,22.26
+Cartagena,04/02/2025,20.14
+Bucaramanga,04/02/2025,18.68
+Pereira,04/02/2025,31.04
+Manizales,04/02/2025,25.78
+Santa Marta,04/02/2025,31.23
+Tunja,04/02/2025,23.94
+Bogota,05/02/2025,23.18
+Medellin,05/02/2025,17.04
+Cali,05/02/2025,15.45
+Barranquilla,05/02/2025,22.96
+Cartagena,05/02/2025,25.9
+Bucaramanga,05/02/2025,28.25
+Pereira,05/02/2025,17.13
+Manizales,05/02/2025,15.51
+Santa Marta,05/02/2025,31.63
+Tunja,05/02/2025,30.65
+Bogota,06/02/2025,20.45
+Medellin,06/02/2025,29.43
+Cali,06/02/2025,32.38
+Barranquilla,06/02/2025,30.3
+Cartagena,06/02/2025,30.01
+Bucaramanga,06/02/2025,23.59
+Pereira,06/02/2025,31.42
+Manizales,06/02/2025,27.59
+Santa Marta,06/02/2025,26.92
+Tunja,06/02/2025,30.98
+Bogota,07/02/2025,25.41
+Medellin,07/02/2025,30.29
+Cali,07/02/2025,34.78
+Barranquilla,07/02/2025,30.44
+Cartagena,07/02/2025,23.14
+Bucaramanga,07/02/2025,26.77
+Pereira,07/02/2025,19.12
+Manizales,07/02/2025,19.52
+Santa Marta,07/02/2025,21.31
+Tunja,07/02/2025,16.08
+Bogota,08/02/2025,22.73
+Medellin,08/02/2025,33.89
+Cali,08/02/2025,32.42
+Barranquilla,08/02/2025,34.91
+Cartagena,08/02/2025,15.51
+Bucaramanga,08/02/2025,28.57
+Pereira,08/02/2025,17.3
+Manizales,08/02/2025,22.57
+Santa Marta,08/02/2025,20.28
+Tunja,08/02/2025,26.28
+Bogota,09/02/2025,31.49
+Medellin,09/02/2025,18.14
+Cali,09/02/2025,29.21
+Barranquilla,09/02/2025,22.66
+Cartagena,09/02/2025,29.12
+Bucaramanga,09/02/2025,20.64
+Pereira,09/02/2025,18.07
+Manizales,09/02/2025,17.09
+Santa Marta,09/02/2025,34.77
+Tunja,09/02/2025,30.72
+Bogota,10/02/2025,25.15
+Medellin,10/02/2025,16.76
+Cali,10/02/2025,22.48
+Barranquilla,10/02/2025,24.85
+Cartagena,10/02/2025,31.21
+Bucaramanga,10/02/2025,31.02
+Pereira,10/02/2025,34.39
+Manizales,10/02/2025,33.21
+Santa Marta,10/02/2025,24.86
+Tunja,10/02/2025,24.64
+Bogota,11/02/2025,18.06
+Medellin,11/02/2025,18.21
+Cali,11/02/2025,29.3
+Barranquilla,11/02/2025,16.97
+Cartagena,11/02/2025,25.39
+Bucaramanga,11/02/2025,18.13
+Pereira,11/02/2025,31.66
+Manizales,11/02/2025,19.8
+Santa Marta,11/02/2025,30.7
+Tunja,11/02/2025,21.92
+Bogota,12/02/2025,33.15
+Medellin,12/02/2025,17.12
+Cali,12/02/2025,16.75
+Barranquilla,12/02/2025,16.4
+Cartagena,12/02/2025,25.63
+Bucaramanga,12/02/2025,32.41
+Pereira,12/02/2025,18.96
+Manizales,12/02/2025,16.02
+Santa Marta,12/02/2025,24.47
+Tunja,12/02/2025,24.57
+Bogota,13/02/2025,19.03
+Medellin,13/02/2025,32.4
+Cali,13/02/2025,28.81
+Barranquilla,13/02/2025,19.81
+Cartagena,13/02/2025,19.43
+Bucaramanga,13/02/2025,22.59
+Pereira,13/02/2025,21.1
+Manizales,13/02/2025,25.86
+Santa Marta,13/02/2025,28.99
+Tunja,13/02/2025,21.33
+Bogota,14/02/2025,28.61
+Medellin,14/02/2025,16.53
+Cali,14/02/2025,30.27
+Barranquilla,14/02/2025,23.04
+Cartagena,14/02/2025,16.69
+Bucaramanga,14/02/2025,28.17
+Pereira,14/02/2025,29.07
+Manizales,14/02/2025,32.45
+Santa Marta,14/02/2025,17.25
+Tunja,14/02/2025,26.64
+Bogota,15/02/2025,26.01
+Medellin,15/02/2025,15.35
+Cali,15/02/2025,29.73
+Barranquilla,15/02/2025,34.16
+Cartagena,15/02/2025,20.72
+Bucaramanga,15/02/2025,20.83
+Pereira,15/02/2025,32.47
+Manizales,15/02/2025,32.87
+Santa Marta,15/02/2025,28.34
+Tunja,15/02/2025,32.98
+Bogota,16/02/2025,18.03
+Medellin,16/02/2025,29.48
+Cali,16/02/2025,18.8
+Barranquilla,16/02/2025,15.25
+Cartagena,16/02/2025,34.72
+Bucaramanga,16/02/2025,28.62
+Pereira,16/02/2025,31.42
+Manizales,16/02/2025,16.07
+Santa Marta,16/02/2025,25.87
+Tunja,16/02/2025,30.16
+Bogota,17/02/2025,15.03
+Medellin,17/02/2025,21.06
+Cali,17/02/2025,21.63
+Barranquilla,17/02/2025,24.33
+Cartagena,17/02/2025,27.02
+Bucaramanga,17/02/2025,25.05
+Pereira,17/02/2025,23.74
+Manizales,17/02/2025,17.94
+Santa Marta,17/02/2025,24.9
+Tunja,17/02/2025,29.49
+Bogota,18/02/2025,28.74
+Medellin,18/02/2025,18.45
+Cali,18/02/2025,23.55
+Barranquilla,18/02/2025,34.81
+Cartagena,18/02/2025,29.03
+Bucaramanga,18/02/2025,16.78
+Pereira,18/02/2025,20.88
+Manizales,18/02/2025,16.19
+Santa Marta,18/02/2025,30.35
+Tunja,18/02/2025,21.42
+Bogota,19/02/2025,33.26
+Medellin,19/02/2025,24.2
+Cali,19/02/2025,31.33
+Barranquilla,19/02/2025,23.19
+Cartagena,19/02/2025,27.75
+Bucaramanga,19/02/2025,17.43
+Pereira,19/02/2025,29.07
+Manizales,19/02/2025,21.13
+Santa Marta,19/02/2025,16.42
+Tunja,19/02/2025,25.71
+Bogota,20/02/2025,33.44
+Medellin,20/02/2025,18.82
+Cali,20/02/2025,22.66
+Barranquilla,20/02/2025,17.31
+Cartagena,20/02/2025,29.11
+Bucaramanga,20/02/2025,29.49
+Pereira,20/02/2025,25.31
+Manizales,20/02/2025,30.84
+Santa Marta,20/02/2025,18.43
+Tunja,20/02/2025,32.21
+Bogota,21/02/2025,16.99
+Medellin,21/02/2025,32.07
+Cali,21/02/2025,15.3
+Barranquilla,21/02/2025,18.23
+Cartagena,21/02/2025,30.37
+Bucaramanga,21/02/2025,32.3
+Pereira,21/02/2025,32.1
+Manizales,21/02/2025,26.6
+Santa Marta,21/02/2025,34.68
+Tunja,21/02/2025,29.49
+Bogota,22/02/2025,15.97
+Medellin,22/02/2025,29.49
+Cali,22/02/2025,16.51
+Barranquilla,22/02/2025,19.39
+Cartagena,22/02/2025,16.44
+Bucaramanga,22/02/2025,19.82
+Pereira,22/02/2025,28.16
+Manizales,22/02/2025,28.96
+Santa Marta,22/02/2025,22.88
+Tunja,22/02/2025,33.84
+Bogota,23/02/2025,16.51
+Medellin,23/02/2025,33.84
+Cali,23/02/2025,24.16
+Barranquilla,23/02/2025,27.16
+Cartagena,23/02/2025,32.38
+Bucaramanga,23/02/2025,20.97
+Pereira,23/02/2025,24.47
+Manizales,23/02/2025,24.04
+Santa Marta,23/02/2025,34.71
+Tunja,23/02/2025,27.05
+Bogota,24/02/2025,23.04
+Medellin,24/02/2025,33.7
+Cali,24/02/2025,20.93
+Barranquilla,24/02/2025,18.75
+Cartagena,24/02/2025,27.31
+Bucaramanga,24/02/2025,23.1
+Pereira,24/02/2025,26.13
+Manizales,24/02/2025,21.13
+Santa Marta,24/02/2025,22.11
+Tunja,24/02/2025,31.58
+Bogota,25/02/2025,27.7
+Medellin,25/02/2025,21.0
+Cali,25/02/2025,23.63
+Barranquilla,25/02/2025,34.32
+Cartagena,25/02/2025,16.41
+Bucaramanga,25/02/2025,20.2
+Pereira,25/02/2025,30.97
+Manizales,25/02/2025,15.83
+Santa Marta,25/02/2025,16.54
+Tunja,25/02/2025,32.11
+Bogota,26/02/2025,15.59
+Medellin,26/02/2025,30.61
+Cali,26/02/2025,30.6
+Barranquilla,26/02/2025,22.7
+Cartagena,26/02/2025,30.33
+Bucaramanga,26/02/2025,32.54
+Pereira,26/02/2025,34.39
+Manizales,26/02/2025,20.23
+Santa Marta,26/02/2025,19.08
+Tunja,26/02/2025,30.16
+Bogota,27/02/2025,18.7
+Medellin,27/02/2025,20.5
+Cali,27/02/2025,19.29
+Barranquilla,27/02/2025,22.35
+Cartagena,27/02/2025,24.4
+Bucaramanga,27/02/2025,29.72
+Pereira,27/02/2025,19.97
+Manizales,27/02/2025,23.82
+Santa Marta,27/02/2025,21.56
+Tunja,27/02/2025,32.56
+Bogota,28/02/2025,34.36
+Medellin,28/02/2025,30.35
+Cali,28/02/2025,19.34
+Barranquilla,28/02/2025,24.49
+Cartagena,28/02/2025,29.05
+Bucaramanga,28/02/2025,26.53
+Pereira,28/02/2025,32.58
+Manizales,28/02/2025,32.41
+Santa Marta,28/02/2025,18.38
+Tunja,28/02/2025,29.27
+Bogota,01/03/2025,31.65
+Medellin,01/03/2025,34.34
+Cali,01/03/2025,24.2
+Barranquilla,01/03/2025,28.71
+Cartagena,01/03/2025,33.56
+Bucaramanga,01/03/2025,24.32
+Pereira,01/03/2025,26.39
+Manizales,01/03/2025,20.78
+Santa Marta,01/03/2025,33.46
+Tunja,01/03/2025,20.28
+Bogota,02/03/2025,22.55
+Medellin,02/03/2025,15.76
+Cali,02/03/2025,25.95
+Barranquilla,02/03/2025,28.67
+Cartagena,02/03/2025,20.33
+Bucaramanga,02/03/2025,34.09
+Pereira,02/03/2025,28.71
+Manizales,02/03/2025,28.82
+Santa Marta,02/03/2025,25.22
+Tunja,02/03/2025,22.68
+Bogota,03/03/2025,15.66
+Medellin,03/03/2025,31.83
+Cali,03/03/2025,20.21
+Barranquilla,03/03/2025,18.51
+Cartagena,03/03/2025,30.47
+Bucaramanga,03/03/2025,20.33
+Pereira,03/03/2025,19.96
+Manizales,03/03/2025,33.42
+Santa Marta,03/03/2025,25.43
+Tunja,03/03/2025,34.79
+Bogota,04/03/2025,21.52
+Medellin,04/03/2025,29.3
+Cali,04/03/2025,21.88
+Barranquilla,04/03/2025,24.36
+Cartagena,04/03/2025,22.96
+Bucaramanga,04/03/2025,21.66
+Pereira,04/03/2025,15.8
+Manizales,04/03/2025,28.26
+Santa Marta,04/03/2025,34.42
+Tunja,04/03/2025,26.94
+Bogota,05/03/2025,22.93
+Medellin,05/03/2025,25.05
+Cali,05/03/2025,25.92
+Barranquilla,05/03/2025,20.59
+Cartagena,05/03/2025,29.97
+Bucaramanga,05/03/2025,18.89
+Pereira,05/03/2025,25.75
+Manizales,05/03/2025,16.83
+Santa Marta,05/03/2025,15.95
+Tunja,05/03/2025,15.71
+Bogota,06/03/2025,19.35
+Medellin,06/03/2025,34.07
+Cali,06/03/2025,19.5
+Barranquilla,06/03/2025,29.31
+Cartagena,06/03/2025,15.17
+Bucaramanga,06/03/2025,33.02
+Pereira,06/03/2025,25.37
+Manizales,06/03/2025,25.12
+Santa Marta,06/03/2025,16.76
+Tunja,06/03/2025,21.48
+Bogota,07/03/2025,17.81
+Medellin,07/03/2025,17.94
+Cali,07/03/2025,26.14
+Barranquilla,07/03/2025,26.02
+Cartagena,07/03/2025,24.58
+Bucaramanga,07/03/2025,15.27
+Pereira,07/03/2025,18.68
+Manizales,07/03/2025,34.34
+Santa Marta,07/03/2025,24.8
+Tunja,07/03/2025,32.81
+Bogota,08/03/2025,28.74
+Medellin,08/03/2025,19.82
+Cali,08/03/2025,22.48
+Barranquilla,08/03/2025,27.02
+Cartagena,08/03/2025,27.37
+Bucaramanga,08/03/2025,27.59
+Pereira,08/03/2025,19.91
+Manizales,08/03/2025,22.06
+Santa Marta,08/03/2025,31.59
+Tunja,08/03/2025,30.92
+Bogota,09/03/2025,31.2
+Medellin,09/03/2025,31.18
+Cali,09/03/2025,21.15
+Barranquilla,09/03/2025,17.62
+Cartagena,09/03/2025,21.49
+Bucaramanga,09/03/2025,29.8
+Pereira,09/03/2025,20.9
+Manizales,09/03/2025,27.18
+Santa Marta,09/03/2025,22.54
+Tunja,09/03/2025,15.87
+Bogota,10/03/2025,15.43
+Medellin,10/03/2025,24.07
+Cali,10/03/2025,20.78
+Barranquilla,10/03/2025,30.45
+Cartagena,10/03/2025,31.24
+Bucaramanga,10/03/2025,27.68
+Pereira,10/03/2025,20.27
+Manizales,10/03/2025,34.59
+Santa Marta,10/03/2025,16.68
+Tunja,10/03/2025,15.55
+Bogota,11/03/2025,34.63
+Medellin,11/03/2025,30.79
+Cali,11/03/2025,23.46
+Barranquilla,11/03/2025,32.04
+Cartagena,11/03/2025,27.43
+Bucaramanga,11/03/2025,21.88
+Pereira,11/03/2025,19.69
+Manizales,11/03/2025,17.23
+Santa Marta,11/03/2025,30.19
+Tunja,11/03/2025,27.28
+Bogota,12/03/2025,18.95
+Medellin,12/03/2025,23.1
+Cali,12/03/2025,15.16
+Barranquilla,12/03/2025,25.44
+Cartagena,12/03/2025,34.89
+Bucaramanga,12/03/2025,23.09
+Pereira,12/03/2025,25.95
+Manizales,12/03/2025,32.52
+Santa Marta,12/03/2025,32.0
+Tunja,12/03/2025,16.74
+Bogota,13/03/2025,30.92
+Medellin,13/03/2025,19.95
+Cali,13/03/2025,19.07
+Barranquilla,13/03/2025,34.75
+Cartagena,13/03/2025,18.34
+Bucaramanga,13/03/2025,20.8
+Pereira,13/03/2025,22.81
+Manizales,13/03/2025,16.65
+Santa Marta,13/03/2025,33.47
+Tunja,13/03/2025,34.72
+Bogota,14/03/2025,32.07
+Medellin,14/03/2025,31.33
+Cali,14/03/2025,16.94
+Barranquilla,14/03/2025,29.09
+Cartagena,14/03/2025,34.43
+Bucaramanga,14/03/2025,31.8
+Pereira,14/03/2025,33.32
+Manizales,14/03/2025,15.92
+Santa Marta,14/03/2025,21.5
+Tunja,14/03/2025,27.49
+Bogota,15/03/2025,21.79
+Medellin,15/03/2025,24.66
+Cali,15/03/2025,22.46
+Barranquilla,15/03/2025,26.89
+Cartagena,15/03/2025,18.58
+Bucaramanga,15/03/2025,19.82
+Pereira,15/03/2025,19.97
+Manizales,15/03/2025,30.65
+Santa Marta,15/03/2025,18.17
+Tunja,15/03/2025,26.79
+Bogota,16/03/2025,16.54
+Medellin,16/03/2025,24.42
+Cali,16/03/2025,18.1
+Barranquilla,16/03/2025,18.17
+Cartagena,16/03/2025,17.35
+Bucaramanga,16/03/2025,26.53
+Pereira,16/03/2025,29.31
+Manizales,16/03/2025,24.78
+Santa Marta,16/03/2025,25.2
+Tunja,16/03/2025,15.23
+Bogota,17/03/2025,23.44
+Medellin,17/03/2025,15.0
+Cali,17/03/2025,29.27
+Barranquilla,17/03/2025,16.18
+Cartagena,17/03/2025,15.5
+Bucaramanga,17/03/2025,33.82
+Pereira,17/03/2025,28.9
+Manizales,17/03/2025,29.08
+Santa Marta,17/03/2025,19.34
+Tunja,17/03/2025,29.22
+Bogota,18/03/2025,33.66
+Medellin,18/03/2025,17.66
+Cali,18/03/2025,26.35
+Barranquilla,18/03/2025,23.22
+Cartagena,18/03/2025,18.62
+Bucaramanga,18/03/2025,23.95
+Pereira,18/03/2025,26.69
+Manizales,18/03/2025,17.89
+Santa Marta,18/03/2025,15.69
+Tunja,18/03/2025,16.75
+Bogota,19/03/2025,16.04
+Medellin,19/03/2025,18.45
+Cali,19/03/2025,34.12
+Barranquilla,19/03/2025,18.09
+Cartagena,19/03/2025,17.59
+Bucaramanga,19/03/2025,19.4
+Pereira,19/03/2025,19.33
+Manizales,19/03/2025,29.44
+Santa Marta,19/03/2025,24.94
+Tunja,19/03/2025,16.68
+Bogota,20/03/2025,28.92
+Medellin,20/03/2025,31.13
+Cali,20/03/2025,29.38
+Barranquilla,20/03/2025,19.68
+Cartagena,20/03/2025,15.62
+Bucaramanga,20/03/2025,31.92
+Pereira,20/03/2025,23.66
+Manizales,20/03/2025,32.75
+Santa Marta,20/03/2025,23.34
+Tunja,20/03/2025,20.0
+Bogota,21/03/2025,25.5
+Medellin,21/03/2025,27.97
+Cali,21/03/2025,34.31
+Barranquilla,21/03/2025,21.75
+Cartagena,21/03/2025,27.51
+Bucaramanga,21/03/2025,18.38
+Pereira,21/03/2025,33.08
+Manizales,21/03/2025,31.69
+Santa Marta,21/03/2025,34.91
+Tunja,21/03/2025,18.46
+Bogota,22/03/2025,20.81
+Medellin,22/03/2025,27.82
+Cali,22/03/2025,15.77
+Barranquilla,22/03/2025,15.5
+Cartagena,22/03/2025,27.01
+Bucaramanga,22/03/2025,23.6
+Pereira,22/03/2025,18.33
+Manizales,22/03/2025,15.07
+Santa Marta,22/03/2025,17.61
+Tunja,22/03/2025,25.34
+Bogota,23/03/2025,16.06
+Medellin,23/03/2025,31.49
+Cali,23/03/2025,33.27
+Barranquilla,23/03/2025,15.69
+Cartagena,23/03/2025,16.94
+Bucaramanga,23/03/2025,17.44
+Pereira,23/03/2025,26.94
+Manizales,23/03/2025,24.58
+Santa Marta,23/03/2025,15.56
+Tunja,23/03/2025,19.57
+Bogota,24/03/2025,21.42
+Medellin,24/03/2025,27.66
+Cali,24/03/2025,23.25
+Barranquilla,24/03/2025,30.44
+Cartagena,24/03/2025,17.14
+Bucaramanga,24/03/2025,17.64
+Pereira,24/03/2025,30.37
+Manizales,24/03/2025,22.7
+Santa Marta,24/03/2025,24.0
+Tunja,24/03/2025,27.18
+Bogota,25/03/2025,20.71
+Medellin,25/03/2025,17.86
+Cali,25/03/2025,33.03
+Barranquilla,25/03/2025,20.5
+Cartagena,25/03/2025,32.54
+Bucaramanga,25/03/2025,33.73
+Pereira,25/03/2025,15.78
+Manizales,25/03/2025,15.97
+Santa Marta,25/03/2025,21.35
+Tunja,25/03/2025,19.06
+Bogota,26/03/2025,28.45
+Medellin,26/03/2025,33.3
+Cali,26/03/2025,19.79
+Barranquilla,26/03/2025,30.21
+Cartagena,26/03/2025,30.33
+Bucaramanga,26/03/2025,30.88
+Pereira,26/03/2025,29.47
+Manizales,26/03/2025,33.35
+Santa Marta,26/03/2025,16.08
+Tunja,26/03/2025,34.62
+Bogota,27/03/2025,26.37
+Medellin,27/03/2025,26.34
+Cali,27/03/2025,19.89
+Barranquilla,27/03/2025,16.59
+Cartagena,27/03/2025,27.95
+Bucaramanga,27/03/2025,24.42
+Pereira,27/03/2025,26.18
+Manizales,27/03/2025,21.59
+Santa Marta,27/03/2025,24.98
+Tunja,27/03/2025,22.68
+Bogota,28/03/2025,24.0
+Medellin,28/03/2025,20.35
+Cali,28/03/2025,24.77
+Barranquilla,28/03/2025,27.32
+Cartagena,28/03/2025,23.05
+Bucaramanga,28/03/2025,23.33
+Pereira,28/03/2025,29.64
+Manizales,28/03/2025,26.21
+Santa Marta,28/03/2025,26.81
+Tunja,28/03/2025,27.15
+Bogota,29/03/2025,27.1
+Medellin,29/03/2025,31.57
+Cali,29/03/2025,22.04
+Barranquilla,29/03/2025,15.12
+Cartagena,29/03/2025,20.7
+Bucaramanga,29/03/2025,31.79
+Pereira,29/03/2025,21.72
+Manizales,29/03/2025,28.97
+Santa Marta,29/03/2025,19.68
+Tunja,29/03/2025,19.76
+Bogota,30/03/2025,29.2
+Medellin,30/03/2025,21.95
+Cali,30/03/2025,33.32
+Barranquilla,30/03/2025,20.11
+Cartagena,30/03/2025,18.87
+Bucaramanga,30/03/2025,20.2
+Pereira,30/03/2025,16.35
+Manizales,30/03/2025,23.69
+Santa Marta,30/03/2025,19.87
+Tunja,30/03/2025,27.68
+Bogota,31/03/2025,34.33
+Medellin,31/03/2025,18.51
+Cali,31/03/2025,16.4
+Barranquilla,31/03/2025,33.38
+Cartagena,31/03/2025,26.65
+Bucaramanga,31/03/2025,23.56
+Pereira,31/03/2025,31.92
+Manizales,31/03/2025,33.56
+Santa Marta,31/03/2025,21.47
+Tunja,31/03/2025,19.01
+Bogota,01/04/2025,20.71
+Medellin,01/04/2025,20.35
+Cali,01/04/2025,17.7
+Barranquilla,01/04/2025,28.2
+Cartagena,01/04/2025,16.14
+Bucaramanga,01/04/2025,17.14
+Pereira,01/04/2025,16.73
+Manizales,01/04/2025,19.84
+Santa Marta,01/04/2025,19.97
+Tunja,01/04/2025,33.62
+Bogota,02/04/2025,25.09
+Medellin,02/04/2025,28.57
+Cali,02/04/2025,21.51
+Barranquilla,02/04/2025,29.04
+Cartagena,02/04/2025,21.52
+Bucaramanga,02/04/2025,22.89
+Pereira,02/04/2025,16.17
+Manizales,02/04/2025,26.25
+Santa Marta,02/04/2025,31.14
+Tunja,02/04/2025,31.09
+Bogota,03/04/2025,30.4
+Medellin,03/04/2025,17.6
+Cali,03/04/2025,32.41
+Barranquilla,03/04/2025,25.7
+Cartagena,03/04/2025,32.76
+Bucaramanga,03/04/2025,18.34
+Pereira,03/04/2025,27.62
+Manizales,03/04/2025,20.04
+Santa Marta,03/04/2025,33.73
+Tunja,03/04/2025,20.07
+Bogota,04/04/2025,29.13
+Medellin,04/04/2025,24.32
+Cali,04/04/2025,34.3
+Barranquilla,04/04/2025,32.98
+Cartagena,04/04/2025,28.31
+Bucaramanga,04/04/2025,34.28
+Pereira,04/04/2025,34.35
+Manizales,04/04/2025,20.32
+Santa Marta,04/04/2025,30.53
+Tunja,04/04/2025,32.78
+Bogota,05/04/2025,20.56
+Medellin,05/04/2025,23.25
+Cali,05/04/2025,17.56
+Barranquilla,05/04/2025,22.32
+Cartagena,05/04/2025,32.85
+Bucaramanga,05/04/2025,21.71
+Pereira,05/04/2025,25.32
+Manizales,05/04/2025,15.02
+Santa Marta,05/04/2025,33.65
+Tunja,05/04/2025,29.59
+Bogota,06/04/2025,31.81
+Medellin,06/04/2025,29.45
+Cali,06/04/2025,34.71
+Barranquilla,06/04/2025,17.46
+Cartagena,06/04/2025,15.1
+Bucaramanga,06/04/2025,16.61
+Pereira,06/04/2025,17.96
+Manizales,06/04/2025,32.23
+Santa Marta,06/04/2025,15.47
+Tunja,06/04/2025,17.89
+Bogota,07/04/2025,34.11
+Medellin,07/04/2025,20.76
+Cali,07/04/2025,21.09
+Barranquilla,07/04/2025,20.48
+Cartagena,07/04/2025,34.84
+Bucaramanga,07/04/2025,26.93
+Pereira,07/04/2025,27.69
+Manizales,07/04/2025,22.44
+Santa Marta,07/04/2025,16.01
+Tunja,07/04/2025,24.8
+Bogota,08/04/2025,30.65
+Medellin,08/04/2025,34.25
+Cali,08/04/2025,34.23
+Barranquilla,08/04/2025,30.48
+Cartagena,08/04/2025,34.3
+Bucaramanga,08/04/2025,33.33
+Pereira,08/04/2025,26.4
+Manizales,08/04/2025,22.47
+Santa Marta,08/04/2025,18.24
+Tunja,08/04/2025,30.73
+Bogota,09/04/2025,32.29
+Medellin,09/04/2025,16.44
+Cali,09/04/2025,33.73
+Barranquilla,09/04/2025,17.0
+Cartagena,09/04/2025,18.96
+Bucaramanga,09/04/2025,17.65
+Pereira,09/04/2025,32.04
+Manizales,09/04/2025,26.48
+Santa Marta,09/04/2025,15.97
+Tunja,09/04/2025,16.29
+Bogota,10/04/2025,18.37
+Medellin,10/04/2025,16.54
+Cali,10/04/2025,20.74
+Barranquilla,10/04/2025,23.02
+Cartagena,10/04/2025,34.42
+Bucaramanga,10/04/2025,29.47
+Pereira,10/04/2025,29.25
+Manizales,10/04/2025,30.22
+Santa Marta,10/04/2025,19.82
+Tunja,10/04/2025,20.66
+Bogota,11/04/2025,15.14
+Medellin,11/04/2025,27.06
+Cali,11/04/2025,33.85
+Barranquilla,11/04/2025,33.36
+Cartagena,11/04/2025,27.0
+Bucaramanga,11/04/2025,30.39
+Pereira,11/04/2025,24.87
+Manizales,11/04/2025,34.01
+Santa Marta,11/04/2025,21.43
+Tunja,11/04/2025,16.45
+Bogota,12/04/2025,32.92
+Medellin,12/04/2025,28.29
+Cali,12/04/2025,15.1
+Barranquilla,12/04/2025,23.89
+Cartagena,12/04/2025,25.49
+Bucaramanga,12/04/2025,29.46
+Pereira,12/04/2025,20.3
+Manizales,12/04/2025,21.29
+Santa Marta,12/04/2025,34.73
+Tunja,12/04/2025,19.2
+Bogota,13/04/2025,16.61
+Medellin,13/04/2025,30.83
+Cali,13/04/2025,33.82
+Barranquilla,13/04/2025,27.5
+Cartagena,13/04/2025,28.6
+Bucaramanga,13/04/2025,24.52
+Pereira,13/04/2025,21.68
+Manizales,13/04/2025,34.26
+Santa Marta,13/04/2025,26.02
+Tunja,13/04/2025,20.96
+Bogota,14/04/2025,29.05
+Medellin,14/04/2025,17.96
+Cali,14/04/2025,32.67
+Barranquilla,14/04/2025,29.01
+Cartagena,14/04/2025,29.11
+Bucaramanga,14/04/2025,31.63
+Pereira,14/04/2025,19.7
+Manizales,14/04/2025,29.83
+Santa Marta,14/04/2025,27.47
+Tunja,14/04/2025,22.92
+Bogota,15/04/2025,15.47
+Medellin,15/04/2025,20.9
+Cali,15/04/2025,17.93
+Barranquilla,15/04/2025,27.38
+Cartagena,15/04/2025,17.34
+Bucaramanga,15/04/2025,19.77
+Pereira,15/04/2025,31.32
+Manizales,15/04/2025,24.36
+Santa Marta,15/04/2025,22.99
+Tunja,15/04/2025,34.56
+Bogota,16/04/2025,16.76
+Medellin,16/04/2025,28.05
+Cali,16/04/2025,23.07
+Barranquilla,16/04/2025,33.47
+Cartagena,16/04/2025,15.1
+Bucaramanga,16/04/2025,24.84
+Pereira,16/04/2025,17.14
+Manizales,16/04/2025,22.28
+Santa Marta,16/04/2025,31.15
+Tunja,16/04/2025,27.5
+Bogota,17/04/2025,32.47
+Medellin,17/04/2025,26.8
+Cali,17/04/2025,16.32
+Barranquilla,17/04/2025,30.83
+Cartagena,17/04/2025,26.04
+Bucaramanga,17/04/2025,15.38
+Pereira,17/04/2025,15.45
+Manizales,17/04/2025,20.47
+Santa Marta,17/04/2025,29.65
+Tunja,17/04/2025,30.15
+Bogota,18/04/2025,29.7
+Medellin,18/04/2025,29.0
+Cali,18/04/2025,24.87
+Barranquilla,18/04/2025,28.76
+Cartagena,18/04/2025,34.74
+Bucaramanga,18/04/2025,17.49
+Pereira,18/04/2025,26.1
+Manizales,18/04/2025,29.6
+Santa Marta,18/04/2025,18.6
+Tunja,18/04/2025,17.69
+Bogota,19/04/2025,15.49
+Medellin,19/04/2025,34.59
+Cali,19/04/2025,33.03
+Barranquilla,19/04/2025,24.43
+Cartagena,19/04/2025,29.55
+Bucaramanga,19/04/2025,24.53
+Pereira,19/04/2025,26.69
+Manizales,19/04/2025,31.37
+Santa Marta,19/04/2025,28.37
+Tunja,19/04/2025,27.12
+Bogota,20/04/2025,26.83
+Medellin,20/04/2025,28.61
+Cali,20/04/2025,30.76
+Barranquilla,20/04/2025,22.41
+Cartagena,20/04/2025,27.0
+Bucaramanga,20/04/2025,33.22
+Pereira,20/04/2025,25.11
+Manizales,20/04/2025,24.12
+Santa Marta,20/04/2025,31.12
+Tunja,20/04/2025,32.76
+Bogota,21/04/2025,21.23
+Medellin,21/04/2025,26.46
+Cali,21/04/2025,21.82
+Barranquilla,21/04/2025,28.66
+Cartagena,21/04/2025,27.73
+Bucaramanga,21/04/2025,34.0
+Pereira,21/04/2025,20.33
+Manizales,21/04/2025,24.68
+Santa Marta,21/04/2025,19.16
+Tunja,21/04/2025,34.98
+Bogota,22/04/2025,31.48
+Medellin,22/04/2025,27.04
+Cali,22/04/2025,22.41
+Barranquilla,22/04/2025,34.31
+Cartagena,22/04/2025,32.3
+Bucaramanga,22/04/2025,31.77
+Pereira,22/04/2025,29.79
+Manizales,22/04/2025,17.27
+Santa Marta,22/04/2025,34.51
+Tunja,22/04/2025,29.37
+Bogota,23/04/2025,33.31
+Medellin,23/04/2025,24.5
+Cali,23/04/2025,32.76
+Barranquilla,23/04/2025,20.59
+Cartagena,23/04/2025,23.98
+Bucaramanga,23/04/2025,17.35
+Pereira,23/04/2025,29.67
+Manizales,23/04/2025,17.74
+Santa Marta,23/04/2025,31.0
+Tunja,23/04/2025,15.58
+Bogota,24/04/2025,18.96
+Medellin,24/04/2025,26.64
+Cali,24/04/2025,28.99
+Barranquilla,24/04/2025,17.31
+Cartagena,24/04/2025,33.56
+Bucaramanga,24/04/2025,28.14
+Pereira,24/04/2025,17.48
+Manizales,24/04/2025,29.61
+Santa Marta,24/04/2025,32.17
+Tunja,24/04/2025,20.91
+Bogota,25/04/2025,29.77
+Medellin,25/04/2025,21.65
+Cali,25/04/2025,29.19
+Barranquilla,25/04/2025,28.01
+Cartagena,25/04/2025,19.66
+Bucaramanga,25/04/2025,23.33
+Pereira,25/04/2025,32.81
+Manizales,25/04/2025,24.87
+Santa Marta,25/04/2025,25.65
+Tunja,25/04/2025,32.96
+Bogota,26/04/2025,28.41
+Medellin,26/04/2025,20.06
+Cali,26/04/2025,26.55
+Barranquilla,26/04/2025,34.81
+Cartagena,26/04/2025,21.22
+Bucaramanga,26/04/2025,19.45
+Pereira,26/04/2025,26.74
+Manizales,26/04/2025,20.54
+Santa Marta,26/04/2025,22.28
+Tunja,26/04/2025,15.45
+Bogota,27/04/2025,15.9
+Medellin,27/04/2025,26.3
+Cali,27/04/2025,29.67
+Barranquilla,27/04/2025,17.36
+Cartagena,27/04/2025,18.22
+Bucaramanga,27/04/2025,33.66
+Pereira,27/04/2025,20.47
+Manizales,27/04/2025,24.03
+Santa Marta,27/04/2025,25.24
+Tunja,27/04/2025,17.25
+Bogota,28/04/2025,28.87
+Medellin,28/04/2025,19.65
+Cali,28/04/2025,33.58
+Barranquilla,28/04/2025,31.24
+Cartagena,28/04/2025,18.62
+Bucaramanga,28/04/2025,32.89
+Pereira,28/04/2025,34.44
+Manizales,28/04/2025,24.93
+Santa Marta,28/04/2025,30.22
+Tunja,28/04/2025,17.0
+Bogota,29/04/2025,15.72
+Medellin,29/04/2025,26.91
+Cali,29/04/2025,24.78
+Barranquilla,29/04/2025,26.44
+Cartagena,29/04/2025,16.79
+Bucaramanga,29/04/2025,16.79
+Pereira,29/04/2025,20.45
+Manizales,29/04/2025,23.21
+Santa Marta,29/04/2025,33.53
+Tunja,29/04/2025,18.88
+Bogota,30/04/2025,27.21
+Medellin,30/04/2025,34.84
+Cali,30/04/2025,22.51
+Barranquilla,30/04/2025,29.78
+Cartagena,30/04/2025,34.89
+Bucaramanga,30/04/2025,34.39
+Pereira,30/04/2025,16.1
+Manizales,30/04/2025,20.9
+Santa Marta,30/04/2025,19.49
+Tunja,30/04/2025,26.13
+Bogota,01/05/2025,20.11
+Medellin,01/05/2025,23.8
+Cali,01/05/2025,15.79
+Barranquilla,01/05/2025,31.69
+Cartagena,01/05/2025,25.52
+Bucaramanga,01/05/2025,33.53
+Pereira,01/05/2025,23.1
+Manizales,01/05/2025,21.96
+Santa Marta,01/05/2025,19.25
+Tunja,01/05/2025,25.71
+Bogota,02/05/2025,28.72
+Medellin,02/05/2025,26.64
+Cali,02/05/2025,16.56
+Barranquilla,02/05/2025,22.11
+Cartagena,02/05/2025,26.23
+Bucaramanga,02/05/2025,19.9
+Pereira,02/05/2025,19.97
+Manizales,02/05/2025,34.36
+Santa Marta,02/05/2025,15.06
+Tunja,02/05/2025,28.7
+Bogota,03/05/2025,23.51
+Medellin,03/05/2025,30.93
+Cali,03/05/2025,20.48
+Barranquilla,03/05/2025,23.0
+Cartagena,03/05/2025,29.41
+Bucaramanga,03/05/2025,29.94
+Pereira,03/05/2025,19.3
+Manizales,03/05/2025,30.67
+Santa Marta,03/05/2025,26.89
+Tunja,03/05/2025,29.66
+Bogota,04/05/2025,17.35
+Medellin,04/05/2025,26.72
+Cali,04/05/2025,15.1
+Barranquilla,04/05/2025,17.72
+Cartagena,04/05/2025,16.15
+Bucaramanga,04/05/2025,30.72
+Pereira,04/05/2025,15.42
+Manizales,04/05/2025,15.71
+Santa Marta,04/05/2025,24.49
+Tunja,04/05/2025,24.7
+Bogota,05/05/2025,31.29
+Medellin,05/05/2025,21.87
+Cali,05/05/2025,25.81
+Barranquilla,05/05/2025,27.38
+Cartagena,05/05/2025,20.91
+Bucaramanga,05/05/2025,32.62
+Pereira,05/05/2025,20.13
+Manizales,05/05/2025,16.96
+Santa Marta,05/05/2025,15.09
+Tunja,05/05/2025,31.68
+Bogota,06/05/2025,33.57
+Medellin,06/05/2025,27.61
+Cali,06/05/2025,29.35
+Barranquilla,06/05/2025,24.71
+Cartagena,06/05/2025,18.36
+Bucaramanga,06/05/2025,30.62
+Pereira,06/05/2025,15.1
+Manizales,06/05/2025,27.64
+Santa Marta,06/05/2025,17.84
+Tunja,06/05/2025,34.98
+Bogota,07/05/2025,16.94
+Medellin,07/05/2025,16.44
+Cali,07/05/2025,25.53
+Barranquilla,07/05/2025,25.97
+Cartagena,07/05/2025,31.78
+Bucaramanga,07/05/2025,15.71
+Pereira,07/05/2025,32.53
+Manizales,07/05/2025,18.58
+Santa Marta,07/05/2025,24.88
+Tunja,07/05/2025,29.48
+Bogota,08/05/2025,30.64
+Medellin,08/05/2025,26.01
+Cali,08/05/2025,29.81
+Barranquilla,08/05/2025,26.64
+Cartagena,08/05/2025,20.06
+Bucaramanga,08/05/2025,24.72
+Pereira,08/05/2025,22.72
+Manizales,08/05/2025,29.6
+Santa Marta,08/05/2025,24.19
+Tunja,08/05/2025,19.77
+Bogota,09/05/2025,30.15
+Medellin,09/05/2025,16.08
+Cali,09/05/2025,34.84
+Barranquilla,09/05/2025,17.25
+Cartagena,09/05/2025,17.77
+Bucaramanga,09/05/2025,33.85
+Pereira,09/05/2025,17.98
+Manizales,09/05/2025,34.05
+Santa Marta,09/05/2025,22.65
+Tunja,09/05/2025,23.84
+Bogota,10/05/2025,30.72
+Medellin,10/05/2025,24.38
+Cali,10/05/2025,31.8
+Barranquilla,10/05/2025,31.13
+Cartagena,10/05/2025,17.3
+Bucaramanga,10/05/2025,27.47
+Pereira,10/05/2025,21.48
+Manizales,10/05/2025,24.39
+Santa Marta,10/05/2025,17.48
+Tunja,10/05/2025,21.75
+Bogota,11/05/2025,24.53
+Medellin,11/05/2025,23.66
+Cali,11/05/2025,26.8
+Barranquilla,11/05/2025,27.46
+Cartagena,11/05/2025,16.47
+Bucaramanga,11/05/2025,31.26
+Pereira,11/05/2025,34.02
+Manizales,11/05/2025,30.67
+Santa Marta,11/05/2025,23.61
+Tunja,11/05/2025,31.45
+Bogota,12/05/2025,17.25
+Medellin,12/05/2025,24.48
+Cali,12/05/2025,15.15
+Barranquilla,12/05/2025,15.59
+Cartagena,12/05/2025,18.72
+Bucaramanga,12/05/2025,33.47
+Pereira,12/05/2025,16.01
+Manizales,12/05/2025,34.77
+Santa Marta,12/05/2025,15.39
+Tunja,12/05/2025,30.13
+Bogota,13/05/2025,29.91
+Medellin,13/05/2025,17.83
+Cali,13/05/2025,15.16
+Barranquilla,13/05/2025,25.24
+Cartagena,13/05/2025,16.57
+Bucaramanga,13/05/2025,29.47
+Pereira,13/05/2025,33.5
+Manizales,13/05/2025,25.33
+Santa Marta,13/05/2025,18.67
+Tunja,13/05/2025,21.48
+Bogota,14/05/2025,20.51
+Medellin,14/05/2025,31.21
+Cali,14/05/2025,17.89
+Barranquilla,14/05/2025,25.64
+Cartagena,14/05/2025,27.3
+Bucaramanga,14/05/2025,30.81
+Pereira,14/05/2025,17.87
+Manizales,14/05/2025,28.62
+Santa Marta,14/05/2025,27.89
+Tunja,14/05/2025,27.33
+Bogota,15/05/2025,26.16
+Medellin,15/05/2025,24.78
+Cali,15/05/2025,32.16
+Barranquilla,15/05/2025,25.32
+Cartagena,15/05/2025,32.44
+Bucaramanga,15/05/2025,25.0
+Pereira,15/05/2025,33.6
+Manizales,15/05/2025,26.15
+Santa Marta,15/05/2025,31.06
+Tunja,15/05/2025,16.14
+Bogota,16/05/2025,29.09
+Medellin,16/05/2025,22.7
+Cali,16/05/2025,19.37
+Barranquilla,16/05/2025,28.16
+Cartagena,16/05/2025,26.03
+Bucaramanga,16/05/2025,23.82
+Pereira,16/05/2025,30.35
+Manizales,16/05/2025,30.21
+Santa Marta,16/05/2025,21.26
+Tunja,16/05/2025,19.9
+Bogota,17/05/2025,34.29
+Medellin,17/05/2025,20.77
+Cali,17/05/2025,34.58
+Barranquilla,17/05/2025,20.84
+Cartagena,17/05/2025,33.8
+Bucaramanga,17/05/2025,30.61
+Pereira,17/05/2025,27.19
+Manizales,17/05/2025,17.06
+Santa Marta,17/05/2025,30.61
+Tunja,17/05/2025,15.4
+Bogota,18/05/2025,28.41
+Medellin,18/05/2025,22.27
+Cali,18/05/2025,21.1
+Barranquilla,18/05/2025,20.87
+Cartagena,18/05/2025,20.92
+Bucaramanga,18/05/2025,32.07
+Pereira,18/05/2025,27.66
+Manizales,18/05/2025,33.64
+Santa Marta,18/05/2025,18.97
+Tunja,18/05/2025,29.9
+Bogota,19/05/2025,19.75
+Medellin,19/05/2025,15.09
+Cali,19/05/2025,29.02
+Barranquilla,19/05/2025,30.86
+Cartagena,19/05/2025,30.57
+Bucaramanga,19/05/2025,33.3
+Pereira,19/05/2025,32.64
+Manizales,19/05/2025,21.15
+Santa Marta,19/05/2025,33.13
+Tunja,19/05/2025,34.78
+Bogota,20/05/2025,32.23
+Medellin,20/05/2025,17.45
+Cali,20/05/2025,26.86
+Barranquilla,20/05/2025,33.91
+Cartagena,20/05/2025,25.86
+Bucaramanga,20/05/2025,25.59
+Pereira,20/05/2025,22.83
+Manizales,20/05/2025,29.67
+Santa Marta,20/05/2025,24.12
+Tunja,20/05/2025,19.13
+Bogota,21/05/2025,23.11
+Medellin,21/05/2025,33.15
+Cali,21/05/2025,25.07
+Barranquilla,21/05/2025,22.22
+Cartagena,21/05/2025,15.5
+Bucaramanga,21/05/2025,30.3
+Pereira,21/05/2025,31.12
+Manizales,21/05/2025,33.5
+Santa Marta,21/05/2025,26.95
+Tunja,21/05/2025,15.87
+Bogota,22/05/2025,21.86
+Medellin,22/05/2025,34.09
+Cali,22/05/2025,17.39
+Barranquilla,22/05/2025,32.85
+Cartagena,22/05/2025,29.29
+Bucaramanga,22/05/2025,15.75
+Pereira,22/05/2025,18.24
+Manizales,22/05/2025,15.67
+Santa Marta,22/05/2025,33.88
+Tunja,22/05/2025,34.43
+Bogota,23/05/2025,33.21
+Medellin,23/05/2025,16.9
+Cali,23/05/2025,30.82
+Barranquilla,23/05/2025,16.77
+Cartagena,23/05/2025,17.55
+Bucaramanga,23/05/2025,27.5
+Pereira,23/05/2025,24.5
+Manizales,23/05/2025,30.52
+Santa Marta,23/05/2025,23.88
+Tunja,23/05/2025,20.02
+Bogota,24/05/2025,27.59
+Medellin,24/05/2025,34.4
+Cali,24/05/2025,15.19
+Barranquilla,24/05/2025,26.27
+Cartagena,24/05/2025,19.66
+Bucaramanga,24/05/2025,16.2
+Pereira,24/05/2025,16.2
+Manizales,24/05/2025,32.07
+Santa Marta,24/05/2025,31.42
+Tunja,24/05/2025,21.03
+Bogota,25/05/2025,15.88
+Medellin,25/05/2025,32.48
+Cali,25/05/2025,31.26
+Barranquilla,25/05/2025,27.9
+Cartagena,25/05/2025,22.56
+Bucaramanga,25/05/2025,21.72
+Pereira,25/05/2025,29.51
+Manizales,25/05/2025,24.07
+Santa Marta,25/05/2025,16.07
+Tunja,25/05/2025,31.89
+Bogota,26/05/2025,26.45
+Medellin,26/05/2025,15.66
+Cali,26/05/2025,16.13
+Barranquilla,26/05/2025,28.11
+Cartagena,26/05/2025,16.88
+Bucaramanga,26/05/2025,34.35
+Pereira,26/05/2025,23.62
+Manizales,26/05/2025,16.56
+Santa Marta,26/05/2025,30.96
+Tunja,26/05/2025,15.01
+Bogota,27/05/2025,27.38
+Medellin,27/05/2025,16.13
+Cali,27/05/2025,22.97
+Barranquilla,27/05/2025,34.97
+Cartagena,27/05/2025,17.98
+Bucaramanga,27/05/2025,27.99
+Pereira,27/05/2025,23.0
+Manizales,27/05/2025,32.98
+Santa Marta,27/05/2025,21.59
+Tunja,27/05/2025,31.41
+Bogota,28/05/2025,33.64
+Medellin,28/05/2025,19.22
+Cali,28/05/2025,28.42
+Barranquilla,28/05/2025,33.29
+Cartagena,28/05/2025,25.43
+Bucaramanga,28/05/2025,28.94
+Pereira,28/05/2025,17.88
+Manizales,28/05/2025,21.2
+Santa Marta,28/05/2025,18.05
+Tunja,28/05/2025,32.58
+Bogota,29/05/2025,16.03
+Medellin,29/05/2025,23.08
+Cali,29/05/2025,18.05
+Barranquilla,29/05/2025,34.76
+Cartagena,29/05/2025,24.59
+Bucaramanga,29/05/2025,21.54
+Pereira,29/05/2025,20.9
+Manizales,29/05/2025,32.41
+Santa Marta,29/05/2025,15.21
+Tunja,29/05/2025,21.57
+Bogota,30/05/2025,24.01
+Medellin,30/05/2025,27.13
+Cali,30/05/2025,22.26
+Barranquilla,30/05/2025,16.87
+Cartagena,30/05/2025,25.05
+Bucaramanga,30/05/2025,26.74
+Pereira,30/05/2025,18.77
+Manizales,30/05/2025,30.44
+Santa Marta,30/05/2025,19.37
+Tunja,30/05/2025,23.12
+Bogota,31/05/2025,16.31
+Medellin,31/05/2025,29.52
+Cali,31/05/2025,23.56
+Barranquilla,31/05/2025,28.49
+Cartagena,31/05/2025,26.32
+Bucaramanga,31/05/2025,18.08
+Pereira,31/05/2025,31.08
+Manizales,31/05/2025,29.27
+Santa Marta,31/05/2025,28.65
+Tunja,31/05/2025,21.01
+Bogota,01/06/2025,31.94
+Medellin,01/06/2025,34.97
+Cali,01/06/2025,25.86
+Barranquilla,01/06/2025,32.26
+Cartagena,01/06/2025,33.85
+Bucaramanga,01/06/2025,31.34
+Pereira,01/06/2025,29.56
+Manizales,01/06/2025,25.71
+Santa Marta,01/06/2025,31.2
+Tunja,01/06/2025,24.93
+Bogota,02/06/2025,19.82
+Medellin,02/06/2025,29.69
+Cali,02/06/2025,23.8
+Barranquilla,02/06/2025,19.49
+Cartagena,02/06/2025,24.82
+Bucaramanga,02/06/2025,19.7
+Pereira,02/06/2025,17.33
+Manizales,02/06/2025,28.37
+Santa Marta,02/06/2025,32.09
+Tunja,02/06/2025,20.42
+Bogota,03/06/2025,25.86
+Medellin,03/06/2025,15.02
+Cali,03/06/2025,21.59
+Barranquilla,03/06/2025,31.04
+Cartagena,03/06/2025,16.88
+Bucaramanga,03/06/2025,19.63
+Pereira,03/06/2025,33.24
+Manizales,03/06/2025,20.38
+Santa Marta,03/06/2025,26.05
+Tunja,03/06/2025,26.24
+Bogota,04/06/2025,34.7
+Medellin,04/06/2025,30.26
+Cali,04/06/2025,31.19
+Barranquilla,04/06/2025,23.94
+Cartagena,04/06/2025,27.38
+Bucaramanga,04/06/2025,34.81
+Pereira,04/06/2025,33.96
+Manizales,04/06/2025,18.39
+Santa Marta,04/06/2025,23.68
+Tunja,04/06/2025,15.46
+Bogota,05/06/2025,27.89
+Medellin,05/06/2025,17.94
+Cali,05/06/2025,30.23
+Barranquilla,05/06/2025,32.6
+Cartagena,05/06/2025,16.56
+Bucaramanga,05/06/2025,24.08
+Pereira,05/06/2025,34.98
+Manizales,05/06/2025,20.41
+Santa Marta,05/06/2025,19.92
+Tunja,05/06/2025,21.08
+Bogota,06/06/2025,34.91
+Medellin,06/06/2025,30.52
+Cali,06/06/2025,22.03
+Barranquilla,06/06/2025,23.78
+Cartagena,06/06/2025,24.13
+Bucaramanga,06/06/2025,21.22
+Pereira,06/06/2025,15.29
+Manizales,06/06/2025,18.9
+Santa Marta,06/06/2025,17.2
+Tunja,06/06/2025,19.18
+Bogota,07/06/2025,15.37
+Medellin,07/06/2025,20.81
+Cali,07/06/2025,30.63
+Barranquilla,07/06/2025,22.19
+Cartagena,07/06/2025,17.97
+Bucaramanga,07/06/2025,34.27
+Pereira,07/06/2025,15.54
+Manizales,07/06/2025,19.42
+Santa Marta,07/06/2025,22.66
+Tunja,07/06/2025,25.76
+Bogota,08/06/2025,30.35
+Medellin,08/06/2025,31.25
+Cali,08/06/2025,29.59
+Barranquilla,08/06/2025,17.91
+Cartagena,08/06/2025,27.69
+Bucaramanga,08/06/2025,16.29
+Pereira,08/06/2025,19.59
+Manizales,08/06/2025,22.05
+Santa Marta,08/06/2025,18.08
+Tunja,08/06/2025,24.36
+Bogota,09/06/2025,24.69
+Medellin,09/06/2025,29.71
+Cali,09/06/2025,31.01
+Barranquilla,09/06/2025,25.91
+Cartagena,09/06/2025,27.8
+Bucaramanga,09/06/2025,18.33
+Pereira,09/06/2025,25.77
+Manizales,09/06/2025,34.27
+Santa Marta,09/06/2025,22.87
+Tunja,09/06/2025,26.18
+Bogota,10/06/2025,24.05
+Medellin,10/06/2025,23.74
+Cali,10/06/2025,15.52
+Barranquilla,10/06/2025,33.03
+Cartagena,10/06/2025,15.95
+Bucaramanga,10/06/2025,28.98
+Pereira,10/06/2025,30.95
+Manizales,10/06/2025,27.03
+Santa Marta,10/06/2025,33.69
+Tunja,10/06/2025,23.51
+Bogota,11/06/2025,22.15
+Medellin,11/06/2025,16.18
+Cali,11/06/2025,26.82
+Barranquilla,11/06/2025,15.76
+Cartagena,11/06/2025,21.81
+Bucaramanga,11/06/2025,28.25
+Pereira,11/06/2025,28.95
+Manizales,11/06/2025,18.24
+Santa Marta,11/06/2025,27.65
+Tunja,11/06/2025,24.19
+Bogota,12/06/2025,27.36
+Medellin,12/06/2025,17.37
+Cali,12/06/2025,23.09
+Barranquilla,12/06/2025,31.56
+Cartagena,12/06/2025,22.25
+Bucaramanga,12/06/2025,30.31
+Pereira,12/06/2025,23.57
+Manizales,12/06/2025,28.86
+Santa Marta,12/06/2025,24.51
+Tunja,12/06/2025,24.87
+Bogota,13/06/2025,25.62
+Medellin,13/06/2025,17.57
+Cali,13/06/2025,24.49
+Barranquilla,13/06/2025,31.32
+Cartagena,13/06/2025,17.96
+Bucaramanga,13/06/2025,23.53
+Pereira,13/06/2025,31.52
+Manizales,13/06/2025,28.88
+Santa Marta,13/06/2025,25.89
+Tunja,13/06/2025,26.86
+Bogota,14/06/2025,23.39
+Medellin,14/06/2025,21.44
+Cali,14/06/2025,28.2
+Barranquilla,14/06/2025,25.67
+Cartagena,14/06/2025,15.1
+Bucaramanga,14/06/2025,24.25
+Pereira,14/06/2025,29.67
+Manizales,14/06/2025,29.3
+Santa Marta,14/06/2025,22.46
+Tunja,14/06/2025,21.74
+Bogota,15/06/2025,31.07
+Medellin,15/06/2025,30.86
+Cali,15/06/2025,28.67
+Barranquilla,15/06/2025,33.33
+Cartagena,15/06/2025,29.46
+Bucaramanga,15/06/2025,29.13
+Pereira,15/06/2025,18.5
+Manizales,15/06/2025,32.72
+Santa Marta,15/06/2025,20.8
+Tunja,15/06/2025,22.03
+Bogota,16/06/2025,19.87
+Medellin,16/06/2025,32.9
+Cali,16/06/2025,20.23
+Barranquilla,16/06/2025,20.73
+Cartagena,16/06/2025,25.37
+Bucaramanga,16/06/2025,15.81
+Pereira,16/06/2025,22.79
+Manizales,16/06/2025,28.95
+Santa Marta,16/06/2025,22.69
+Tunja,16/06/2025,32.06
+Bogota,17/06/2025,23.31
+Medellin,17/06/2025,30.64
+Cali,17/06/2025,18.05
+Barranquilla,17/06/2025,24.43
+Cartagena,17/06/2025,16.25
+Bucaramanga,17/06/2025,15.67
+Pereira,17/06/2025,27.44
+Manizales,17/06/2025,26.38
+Santa Marta,17/06/2025,20.41
+Tunja,17/06/2025,20.41
+Bogota,18/06/2025,27.11
+Medellin,18/06/2025,19.13
+Cali,18/06/2025,15.08
+Barranquilla,18/06/2025,27.21
+Cartagena,18/06/2025,24.57
+Bucaramanga,18/06/2025,29.36
+Pereira,18/06/2025,34.2
+Manizales,18/06/2025,20.58
+Santa Marta,18/06/2025,22.24
+Tunja,18/06/2025,31.33
+Bogota,19/06/2025,23.28
+Medellin,19/06/2025,34.81
+Cali,19/06/2025,21.59
+Barranquilla,19/06/2025,21.41
+Cartagena,19/06/2025,16.15
+Bucaramanga,19/06/2025,19.6
+Pereira,19/06/2025,33.46
+Manizales,19/06/2025,29.78
+Santa Marta,19/06/2025,24.71
+Tunja,19/06/2025,17.5
+Bogota,20/06/2025,20.52
+Medellin,20/06/2025,24.28
+Cali,20/06/2025,30.61
+Barranquilla,20/06/2025,20.38
+Cartagena,20/06/2025,21.53
+Bucaramanga,20/06/2025,29.97
+Pereira,20/06/2025,32.0
+Manizales,20/06/2025,32.8
+Santa Marta,20/06/2025,29.79
+Tunja,20/06/2025,17.97
+Bogota,21/06/2025,31.83
+Medellin,21/06/2025,20.33
+Cali,21/06/2025,29.7
+Barranquilla,21/06/2025,34.01
+Cartagena,21/06/2025,23.97
+Bucaramanga,21/06/2025,17.48
+Pereira,21/06/2025,33.31
+Manizales,21/06/2025,27.1
+Santa Marta,21/06/2025,22.61
+Tunja,21/06/2025,33.84
+Bogota,22/06/2025,24.8
+Medellin,22/06/2025,20.25
+Cali,22/06/2025,21.51
+Barranquilla,22/06/2025,18.92
+Cartagena,22/06/2025,17.18
+Bucaramanga,22/06/2025,32.06
+Pereira,22/06/2025,15.7
+Manizales,22/06/2025,33.95
+Santa Marta,22/06/2025,27.69
+Tunja,22/06/2025,22.25
+Bogota,23/06/2025,19.63
+Medellin,23/06/2025,16.31
+Cali,23/06/2025,29.1
+Barranquilla,23/06/2025,32.65
+Cartagena,23/06/2025,17.53
+Bucaramanga,23/06/2025,19.56
+Pereira,23/06/2025,22.53
+Manizales,23/06/2025,16.02
+Santa Marta,23/06/2025,20.82
+Tunja,23/06/2025,19.31
+Bogota,24/06/2025,18.64
+Medellin,24/06/2025,26.4
+Cali,24/06/2025,21.56
+Barranquilla,24/06/2025,21.7
+Cartagena,24/06/2025,18.38
+Bucaramanga,24/06/2025,20.28
+Pereira,24/06/2025,26.69
+Manizales,24/06/2025,24.08
+Santa Marta,24/06/2025,31.68
+Tunja,24/06/2025,16.27
+Bogota,25/06/2025,15.69
+Medellin,25/06/2025,18.25
+Cali,25/06/2025,27.86
+Barranquilla,25/06/2025,26.04
+Cartagena,25/06/2025,15.68
+Bucaramanga,25/06/2025,17.13
+Pereira,25/06/2025,16.64
+Manizales,25/06/2025,29.19
+Santa Marta,25/06/2025,27.16
+Tunja,25/06/2025,25.17
+Bogota,26/06/2025,30.38
+Medellin,26/06/2025,28.22
+Cali,26/06/2025,22.89
+Barranquilla,26/06/2025,21.77
+Cartagena,26/06/2025,19.9
+Bucaramanga,26/06/2025,30.2
+Pereira,26/06/2025,16.71
+Manizales,26/06/2025,18.74
+Santa Marta,26/06/2025,32.0
+Tunja,26/06/2025,27.45
+Bogota,27/06/2025,22.21
+Medellin,27/06/2025,22.2
+Cali,27/06/2025,28.91
+Barranquilla,27/06/2025,19.62
+Cartagena,27/06/2025,28.25
+Bucaramanga,27/06/2025,22.62
+Pereira,27/06/2025,25.39
+Manizales,27/06/2025,30.1
+Santa Marta,27/06/2025,15.08
+Tunja,27/06/2025,32.67
+Bogota,28/06/2025,20.06
+Medellin,28/06/2025,26.69
+Cali,28/06/2025,18.82
+Barranquilla,28/06/2025,31.92
+Cartagena,28/06/2025,21.34
+Bucaramanga,28/06/2025,15.04
+Pereira,28/06/2025,28.46
+Manizales,28/06/2025,18.55
+Santa Marta,28/06/2025,29.87
+Tunja,28/06/2025,21.28
+Bogota,29/06/2025,30.9
+Medellin,29/06/2025,19.52
+Cali,29/06/2025,28.92
+Barranquilla,29/06/2025,22.28
+Cartagena,29/06/2025,29.74
+Bucaramanga,29/06/2025,23.8
+Pereira,29/06/2025,27.94
+Manizales,29/06/2025,20.7
+Santa Marta,29/06/2025,23.66
+Tunja,29/06/2025,26.38
+Bogota,30/06/2025,16.12
+Medellin,30/06/2025,32.18
+Cali,30/06/2025,23.2
+Barranquilla,30/06/2025,22.49
+Cartagena,30/06/2025,30.4
+Bucaramanga,30/06/2025,27.31
+Pereira,30/06/2025,21.23
+Manizales,30/06/2025,18.24
+Santa Marta,30/06/2025,15.83
+Tunja,30/06/2025,25.26
+Bogota,01/07/2025,29.62
+Medellin,01/07/2025,25.41
+Cali,01/07/2025,15.23
+Barranquilla,01/07/2025,27.34
+Cartagena,01/07/2025,32.87
+Bucaramanga,01/07/2025,31.15
+Pereira,01/07/2025,27.69
+Manizales,01/07/2025,25.72
+Santa Marta,01/07/2025,30.42
+Tunja,01/07/2025,17.22
+Bogota,02/07/2025,28.73
+Medellin,02/07/2025,33.36
+Cali,02/07/2025,15.32
+Barranquilla,02/07/2025,21.59
+Cartagena,02/07/2025,26.81
+Bucaramanga,02/07/2025,33.19
+Pereira,02/07/2025,30.88
+Manizales,02/07/2025,20.84
+Santa Marta,02/07/2025,29.79
+Tunja,02/07/2025,30.92
+Bogota,03/07/2025,33.13
+Medellin,03/07/2025,30.14
+Cali,03/07/2025,22.18
+Barranquilla,03/07/2025,23.49
+Cartagena,03/07/2025,16.18
+Bucaramanga,03/07/2025,17.86
+Pereira,03/07/2025,26.58
+Manizales,03/07/2025,24.89
+Santa Marta,03/07/2025,31.27
+Tunja,03/07/2025,30.8
+Bogota,04/07/2025,16.52
+Medellin,04/07/2025,17.31
+Cali,04/07/2025,33.06
+Barranquilla,04/07/2025,29.45
+Cartagena,04/07/2025,28.64
+Bucaramanga,04/07/2025,31.09
+Pereira,04/07/2025,33.64
+Manizales,04/07/2025,15.13
+Santa Marta,04/07/2025,32.4
+Tunja,04/07/2025,22.58
+Bogota,05/07/2025,28.29
+Medellin,05/07/2025,18.05
+Cali,05/07/2025,29.9
+Barranquilla,05/07/2025,34.05
+Cartagena,05/07/2025,18.67
+Bucaramanga,05/07/2025,23.1
+Pereira,05/07/2025,31.54
+Manizales,05/07/2025,33.18
+Santa Marta,05/07/2025,34.48
+Tunja,05/07/2025,21.08
+Bogota,06/07/2025,19.8
+Medellin,06/07/2025,34.37
+Cali,06/07/2025,30.71
+Barranquilla,06/07/2025,27.03
+Cartagena,06/07/2025,17.79
+Bucaramanga,06/07/2025,23.64
+Pereira,06/07/2025,20.81
+Manizales,06/07/2025,26.31
+Santa Marta,06/07/2025,24.67
+Tunja,06/07/2025,31.88
+Bogota,07/07/2025,34.23
+Medellin,07/07/2025,25.19
+Cali,07/07/2025,25.86
+Barranquilla,07/07/2025,15.99
+Cartagena,07/07/2025,17.96
+Bucaramanga,07/07/2025,31.88
+Pereira,07/07/2025,18.59
+Manizales,07/07/2025,17.17
+Santa Marta,07/07/2025,33.62
+Tunja,07/07/2025,16.22
+Bogota,08/07/2025,33.68
+Medellin,08/07/2025,26.1
+Cali,08/07/2025,28.91
+Barranquilla,08/07/2025,16.22
+Cartagena,08/07/2025,19.59
+Bucaramanga,08/07/2025,16.35
+Pereira,08/07/2025,16.29
+Manizales,08/07/2025,20.11
+Santa Marta,08/07/2025,16.76
+Tunja,08/07/2025,27.16
+Bogota,09/07/2025,31.21
+Medellin,09/07/2025,23.31
+Cali,09/07/2025,20.11
+Barranquilla,09/07/2025,15.68
+Cartagena,09/07/2025,17.16
+Bucaramanga,09/07/2025,22.09
+Pereira,09/07/2025,33.29
+Manizales,09/07/2025,31.21
+Santa Marta,09/07/2025,29.97
+Tunja,09/07/2025,18.04
+Bogota,10/07/2025,16.7
+Medellin,10/07/2025,25.98
+Cali,10/07/2025,20.18
+Barranquilla,10/07/2025,34.37
+Cartagena,10/07/2025,18.32
+Bucaramanga,10/07/2025,21.4
+Pereira,10/07/2025,18.3
+Manizales,10/07/2025,32.76
+Santa Marta,10/07/2025,18.56
+Tunja,10/07/2025,28.04
+Bogota,11/07/2025,17.98
+Medellin,11/07/2025,20.8
+Cali,11/07/2025,26.37
+Barranquilla,11/07/2025,32.88
+Cartagena,11/07/2025,21.18
+Bucaramanga,11/07/2025,15.16
+Pereira,11/07/2025,31.81
+Manizales,11/07/2025,22.89
+Santa Marta,11/07/2025,21.16
+Tunja,11/07/2025,33.27
+Bogota,12/07/2025,24.71
+Medellin,12/07/2025,16.94
+Cali,12/07/2025,17.9
+Barranquilla,12/07/2025,33.53
+Cartagena,12/07/2025,32.64
+Bucaramanga,12/07/2025,34.57
+Pereira,12/07/2025,24.15
+Manizales,12/07/2025,24.7
+Santa Marta,12/07/2025,24.54
+Tunja,12/07/2025,19.55
+Bogota,13/07/2025,34.1
+Medellin,13/07/2025,34.74
+Cali,13/07/2025,25.37
+Barranquilla,13/07/2025,17.66
+Cartagena,13/07/2025,23.56
+Bucaramanga,13/07/2025,26.32
+Pereira,13/07/2025,15.88
+Manizales,13/07/2025,26.47
+Santa Marta,13/07/2025,21.42
+Tunja,13/07/2025,23.38
+Bogota,14/07/2025,32.54
+Medellin,14/07/2025,33.25
+Cali,14/07/2025,28.1
+Barranquilla,14/07/2025,26.27
+Cartagena,14/07/2025,24.3
+Bucaramanga,14/07/2025,20.19
+Pereira,14/07/2025,18.34
+Manizales,14/07/2025,31.88
+Santa Marta,14/07/2025,24.92
+Tunja,14/07/2025,31.5
+Bogota,15/07/2025,33.79
+Medellin,15/07/2025,26.34
+Cali,15/07/2025,25.57
+Barranquilla,15/07/2025,30.36
+Cartagena,15/07/2025,19.9
+Bucaramanga,15/07/2025,15.02
+Pereira,15/07/2025,26.24
+Manizales,15/07/2025,32.72
+Santa Marta,15/07/2025,21.06
+Tunja,15/07/2025,21.86
+Bogota,16/07/2025,15.94
+Medellin,16/07/2025,26.78
+Cali,16/07/2025,24.63
+Barranquilla,16/07/2025,28.3
+Cartagena,16/07/2025,28.34
+Bucaramanga,16/07/2025,25.84
+Pereira,16/07/2025,15.38
+Manizales,16/07/2025,24.47
+Santa Marta,16/07/2025,17.71
+Tunja,16/07/2025,28.82
+Bogota,17/07/2025,30.38
+Medellin,17/07/2025,29.61
+Cali,17/07/2025,33.71
+Barranquilla,17/07/2025,26.04
+Cartagena,17/07/2025,22.08
+Bucaramanga,17/07/2025,20.1
+Pereira,17/07/2025,30.62
+Manizales,17/07/2025,30.81
+Santa Marta,17/07/2025,30.09
+Tunja,17/07/2025,25.2
+Bogota,18/07/2025,17.2
+Medellin,18/07/2025,32.1
+Cali,18/07/2025,34.18
+Barranquilla,18/07/2025,21.67
+Cartagena,18/07/2025,31.93
+Bucaramanga,18/07/2025,25.9
+Pereira,18/07/2025,22.44
+Manizales,18/07/2025,25.47
+Santa Marta,18/07/2025,32.85
+Tunja,18/07/2025,22.87
+Bogota,19/07/2025,23.84
+Medellin,19/07/2025,28.63
+Cali,19/07/2025,33.68
+Barranquilla,19/07/2025,34.32
+Cartagena,19/07/2025,17.43
+Bucaramanga,19/07/2025,25.1
+Pereira,19/07/2025,18.3
+Manizales,19/07/2025,27.15
+Santa Marta,19/07/2025,19.34
+Tunja,19/07/2025,20.07
+Bogota,20/07/2025,22.32
+Medellin,20/07/2025,34.15
+Cali,20/07/2025,31.38
+Barranquilla,20/07/2025,28.92
+Cartagena,20/07/2025,34.38
+Bucaramanga,20/07/2025,18.45
+Pereira,20/07/2025,18.74
+Manizales,20/07/2025,30.09
+Santa Marta,20/07/2025,27.72
+Tunja,20/07/2025,15.7
+Bogota,21/07/2025,34.67
+Medellin,21/07/2025,21.14
+Cali,21/07/2025,18.59
+Barranquilla,21/07/2025,25.09
+Cartagena,21/07/2025,23.11
+Bucaramanga,21/07/2025,18.28
+Pereira,21/07/2025,25.54
+Manizales,21/07/2025,34.6
+Santa Marta,21/07/2025,24.13
+Tunja,21/07/2025,15.74
+Bogota,22/07/2025,15.06
+Medellin,22/07/2025,22.04
+Cali,22/07/2025,15.35
+Barranquilla,22/07/2025,34.59
+Cartagena,22/07/2025,22.69
+Bucaramanga,22/07/2025,27.64
+Pereira,22/07/2025,29.63
+Manizales,22/07/2025,24.16
+Santa Marta,22/07/2025,16.23
+Tunja,22/07/2025,29.75
+Bogota,23/07/2025,27.97
+Medellin,23/07/2025,28.7
+Cali,23/07/2025,19.09
+Barranquilla,23/07/2025,25.26
+Cartagena,23/07/2025,31.09
+Bucaramanga,23/07/2025,15.26
+Pereira,23/07/2025,21.12
+Manizales,23/07/2025,18.94
+Santa Marta,23/07/2025,23.25
+Tunja,23/07/2025,17.61
+Bogota,24/07/2025,24.03
+Medellin,24/07/2025,20.64
+Cali,24/07/2025,16.61
+Barranquilla,24/07/2025,29.43
+Cartagena,24/07/2025,31.16
+Bucaramanga,24/07/2025,16.2
+Pereira,24/07/2025,23.73
+Manizales,24/07/2025,32.59
+Santa Marta,24/07/2025,33.41
+Tunja,24/07/2025,17.68
+Bogota,25/07/2025,29.52
+Medellin,25/07/2025,26.05
+Cali,25/07/2025,33.51
+Barranquilla,25/07/2025,18.95
+Cartagena,25/07/2025,16.86
+Bucaramanga,25/07/2025,32.28
+Pereira,25/07/2025,26.37
+Manizales,25/07/2025,21.32
+Santa Marta,25/07/2025,32.76
+Tunja,25/07/2025,33.48
+Bogota,26/07/2025,15.46
+Medellin,26/07/2025,34.59
+Cali,26/07/2025,18.1
+Barranquilla,26/07/2025,23.92
+Cartagena,26/07/2025,26.12
+Bucaramanga,26/07/2025,23.69
+Pereira,26/07/2025,32.23
+Manizales,26/07/2025,28.12
+Santa Marta,26/07/2025,23.13
+Tunja,26/07/2025,16.7
+Bogota,27/07/2025,33.89
+Medellin,27/07/2025,21.49
+Cali,27/07/2025,33.24
+Barranquilla,27/07/2025,25.52
+Cartagena,27/07/2025,15.86
+Bucaramanga,27/07/2025,24.82
+Pereira,27/07/2025,32.35
+Manizales,27/07/2025,31.11
+Santa Marta,27/07/2025,28.11
+Tunja,27/07/2025,16.07
+Bogota,28/07/2025,34.51
+Medellin,28/07/2025,28.36
+Cali,28/07/2025,27.16
+Barranquilla,28/07/2025,17.28
+Cartagena,28/07/2025,19.59
+Bucaramanga,28/07/2025,32.8
+Pereira,28/07/2025,17.48
+Manizales,28/07/2025,32.1
+Santa Marta,28/07/2025,17.62
+Tunja,28/07/2025,19.05
+Bogota,29/07/2025,22.49
+Medellin,29/07/2025,34.54
+Cali,29/07/2025,33.94
+Barranquilla,29/07/2025,17.1
+Cartagena,29/07/2025,15.74
+Bucaramanga,29/07/2025,31.61
+Pereira,29/07/2025,33.6
+Manizales,29/07/2025,18.24
+Santa Marta,29/07/2025,22.13
+Tunja,29/07/2025,28.44
+Bogota,30/07/2025,30.2
+Medellin,30/07/2025,23.33
+Cali,30/07/2025,15.89
+Barranquilla,30/07/2025,15.61
+Cartagena,30/07/2025,18.02
+Bucaramanga,30/07/2025,19.3
+Pereira,30/07/2025,25.67
+Manizales,30/07/2025,17.59
+Santa Marta,30/07/2025,26.8
+Tunja,30/07/2025,24.32
+Bogota,31/07/2025,30.53
+Medellin,31/07/2025,21.18
+Cali,31/07/2025,21.31
+Barranquilla,31/07/2025,22.29
+Cartagena,31/07/2025,22.51
+Bucaramanga,31/07/2025,22.16
+Pereira,31/07/2025,18.47
+Manizales,31/07/2025,32.8
+Santa Marta,31/07/2025,28.9
+Tunja,31/07/2025,31.71
+Bogota,01/08/2025,28.48
+Medellin,01/08/2025,32.29
+Cali,01/08/2025,33.25
+Barranquilla,01/08/2025,28.55
+Cartagena,01/08/2025,28.43
+Bucaramanga,01/08/2025,26.2
+Pereira,01/08/2025,20.67
+Manizales,01/08/2025,33.16
+Santa Marta,01/08/2025,27.09
+Tunja,01/08/2025,26.91
+Bogota,02/08/2025,34.18
+Medellin,02/08/2025,22.8
+Cali,02/08/2025,25.62
+Barranquilla,02/08/2025,17.1
+Cartagena,02/08/2025,23.72
+Bucaramanga,02/08/2025,15.04
+Pereira,02/08/2025,27.5
+Manizales,02/08/2025,16.01
+Santa Marta,02/08/2025,32.0
+Tunja,02/08/2025,20.04
+Bogota,03/08/2025,20.71
+Medellin,03/08/2025,27.38
+Cali,03/08/2025,23.13
+Barranquilla,03/08/2025,26.74
+Cartagena,03/08/2025,25.49
+Bucaramanga,03/08/2025,24.65
+Pereira,03/08/2025,21.1
+Manizales,03/08/2025,27.79
+Santa Marta,03/08/2025,18.64
+Tunja,03/08/2025,32.1
+Bogota,04/08/2025,23.33
+Medellin,04/08/2025,27.7
+Cali,04/08/2025,26.66
+Barranquilla,04/08/2025,15.11
+Cartagena,04/08/2025,26.87
+Bucaramanga,04/08/2025,21.68
+Pereira,04/08/2025,20.27
+Manizales,04/08/2025,17.5
+Santa Marta,04/08/2025,23.41
+Tunja,04/08/2025,20.29
+Bogota,05/08/2025,25.86
+Medellin,05/08/2025,20.19
+Cali,05/08/2025,23.69
+Barranquilla,05/08/2025,25.92
+Cartagena,05/08/2025,28.66
+Bucaramanga,05/08/2025,20.13
+Pereira,05/08/2025,28.15
+Manizales,05/08/2025,18.7
+Santa Marta,05/08/2025,30.28
+Tunja,05/08/2025,23.02
+Bogota,06/08/2025,16.09
+Medellin,06/08/2025,18.84
+Cali,06/08/2025,27.49
+Barranquilla,06/08/2025,27.3
+Cartagena,06/08/2025,29.68
+Bucaramanga,06/08/2025,16.03
+Pereira,06/08/2025,26.6
+Manizales,06/08/2025,30.68
+Santa Marta,06/08/2025,30.56
+Tunja,06/08/2025,27.51
+Bogota,07/08/2025,23.17
+Medellin,07/08/2025,23.25
+Cali,07/08/2025,19.15
+Barranquilla,07/08/2025,29.99
+Cartagena,07/08/2025,15.56
+Bucaramanga,07/08/2025,32.19
+Pereira,07/08/2025,20.74
+Manizales,07/08/2025,20.92
+Santa Marta,07/08/2025,34.34
+Tunja,07/08/2025,25.23
+Bogota,08/08/2025,32.78
+Medellin,08/08/2025,28.32
+Cali,08/08/2025,34.93
+Barranquilla,08/08/2025,32.09
+Cartagena,08/08/2025,18.13
+Bucaramanga,08/08/2025,26.98
+Pereira,08/08/2025,17.59
+Manizales,08/08/2025,30.62
+Santa Marta,08/08/2025,16.58
+Tunja,08/08/2025,18.33
+Bogota,09/08/2025,30.78
+Medellin,09/08/2025,16.32
+Cali,09/08/2025,21.21
+Barranquilla,09/08/2025,33.96
+Cartagena,09/08/2025,25.3
+Bucaramanga,09/08/2025,15.54
+Pereira,09/08/2025,31.58
+Manizales,09/08/2025,18.51
+Santa Marta,09/08/2025,16.05
+Tunja,09/08/2025,31.02
+Bogota,10/08/2025,25.51
+Medellin,10/08/2025,19.48
+Cali,10/08/2025,31.31
+Barranquilla,10/08/2025,19.88
+Cartagena,10/08/2025,19.18
+Bucaramanga,10/08/2025,25.71
+Pereira,10/08/2025,32.38
+Manizales,10/08/2025,16.36
+Santa Marta,10/08/2025,31.41
+Tunja,10/08/2025,20.08
+Bogota,11/08/2025,33.93
+Medellin,11/08/2025,34.25
+Cali,11/08/2025,24.81
+Barranquilla,11/08/2025,28.57
+Cartagena,11/08/2025,22.21
+Bucaramanga,11/08/2025,33.71
+Pereira,11/08/2025,26.52
+Manizales,11/08/2025,19.6
+Santa Marta,11/08/2025,20.18
+Tunja,11/08/2025,16.6
+Bogota,12/08/2025,30.22
+Medellin,12/08/2025,33.61
+Cali,12/08/2025,18.63
+Barranquilla,12/08/2025,31.57
+Cartagena,12/08/2025,21.47
+Bucaramanga,12/08/2025,29.37
+Pereira,12/08/2025,32.87
+Manizales,12/08/2025,22.18
+Santa Marta,12/08/2025,16.13
+Tunja,12/08/2025,20.38
+Bogota,13/08/2025,23.89
+Medellin,13/08/2025,20.51
+Cali,13/08/2025,34.15
+Barranquilla,13/08/2025,23.73
+Cartagena,13/08/2025,31.84
+Bucaramanga,13/08/2025,16.07
+Pereira,13/08/2025,32.51
+Manizales,13/08/2025,30.72
+Santa Marta,13/08/2025,25.61
+Tunja,13/08/2025,31.09
+Bogota,14/08/2025,31.18
+Medellin,14/08/2025,27.77
+Cali,14/08/2025,22.9
+Barranquilla,14/08/2025,20.63
+Cartagena,14/08/2025,30.06
+Bucaramanga,14/08/2025,19.79
+Pereira,14/08/2025,21.41
+Manizales,14/08/2025,22.54
+Santa Marta,14/08/2025,32.26
+Tunja,14/08/2025,33.05
+Bogota,15/08/2025,17.33
+Medellin,15/08/2025,21.8
+Cali,15/08/2025,33.19
+Barranquilla,15/08/2025,20.78
+Cartagena,15/08/2025,27.62
+Bucaramanga,15/08/2025,29.43
+Pereira,15/08/2025,28.63
+Manizales,15/08/2025,30.05
+Santa Marta,15/08/2025,19.84
+Tunja,15/08/2025,24.11
+Bogota,16/08/2025,16.82
+Medellin,16/08/2025,32.76
+Cali,16/08/2025,21.87
+Barranquilla,16/08/2025,22.55
+Cartagena,16/08/2025,23.52
+Bucaramanga,16/08/2025,32.97
+Pereira,16/08/2025,33.52
+Manizales,16/08/2025,31.06
+Santa Marta,16/08/2025,17.09
+Tunja,16/08/2025,23.7
+Bogota,17/08/2025,15.09
+Medellin,17/08/2025,34.85
+Cali,17/08/2025,20.37
+Barranquilla,17/08/2025,19.77
+Cartagena,17/08/2025,33.4
+Bucaramanga,17/08/2025,31.36
+Pereira,17/08/2025,30.45
+Manizales,17/08/2025,19.67
+Santa Marta,17/08/2025,26.03
+Tunja,17/08/2025,26.65
+Bogota,18/08/2025,31.76
+Medellin,18/08/2025,32.39
+Cali,18/08/2025,20.2
+Barranquilla,18/08/2025,26.18
+Cartagena,18/08/2025,34.33
+Bucaramanga,18/08/2025,23.04
+Pereira,18/08/2025,34.06
+Manizales,18/08/2025,25.74
+Santa Marta,18/08/2025,26.49
+Tunja,18/08/2025,25.9
+Bogota,19/08/2025,25.66
+Medellin,19/08/2025,19.18
+Cali,19/08/2025,25.31
+Barranquilla,19/08/2025,17.14
+Cartagena,19/08/2025,26.2
+Bucaramanga,19/08/2025,26.74
+Pereira,19/08/2025,16.99
+Manizales,19/08/2025,19.88
+Santa Marta,19/08/2025,23.54
+Tunja,19/08/2025,18.8
+Bogota,20/08/2025,27.92
+Medellin,20/08/2025,28.95
+Cali,20/08/2025,26.15
+Barranquilla,20/08/2025,18.39
+Cartagena,20/08/2025,34.45
+Bucaramanga,20/08/2025,32.33
+Pereira,20/08/2025,18.39
+Manizales,20/08/2025,24.56
+Santa Marta,20/08/2025,21.8
+Tunja,20/08/2025,24.61
+Bogota,21/08/2025,30.0
+Medellin,21/08/2025,22.58
+Cali,21/08/2025,34.75
+Barranquilla,21/08/2025,30.52
+Cartagena,21/08/2025,26.77
+Bucaramanga,21/08/2025,16.77
+Pereira,21/08/2025,31.17
+Manizales,21/08/2025,26.41
+Santa Marta,21/08/2025,31.92
+Tunja,21/08/2025,24.04
+Bogota,22/08/2025,21.6
+Medellin,22/08/2025,34.21
+Cali,22/08/2025,25.26
+Barranquilla,22/08/2025,32.6
+Cartagena,22/08/2025,21.47
+Bucaramanga,22/08/2025,27.35
+Pereira,22/08/2025,23.35
+Manizales,22/08/2025,29.72
+Santa Marta,22/08/2025,31.27
+Tunja,22/08/2025,25.19
+Bogota,23/08/2025,26.85
+Medellin,23/08/2025,20.72
+Cali,23/08/2025,25.34
+Barranquilla,23/08/2025,25.87
+Cartagena,23/08/2025,25.74
+Bucaramanga,23/08/2025,15.53
+Pereira,23/08/2025,16.09
+Manizales,23/08/2025,30.18
+Santa Marta,23/08/2025,24.79
+Tunja,23/08/2025,15.33
+Bogota,24/08/2025,34.06
+Medellin,24/08/2025,16.12
+Cali,24/08/2025,34.0
+Barranquilla,24/08/2025,26.8
+Cartagena,24/08/2025,15.41
+Bucaramanga,24/08/2025,17.58
+Pereira,24/08/2025,34.68
+Manizales,24/08/2025,21.63
+Santa Marta,24/08/2025,30.99
+Tunja,24/08/2025,26.49
+Bogota,25/08/2025,19.37
+Medellin,25/08/2025,34.65
+Cali,25/08/2025,19.25
+Barranquilla,25/08/2025,27.97
+Cartagena,25/08/2025,28.04
+Bucaramanga,25/08/2025,21.1
+Pereira,25/08/2025,31.54
+Manizales,25/08/2025,16.7
+Santa Marta,25/08/2025,31.6
+Tunja,25/08/2025,18.72
+Bogota,26/08/2025,15.21
+Medellin,26/08/2025,22.6
+Cali,26/08/2025,23.89
+Barranquilla,26/08/2025,30.45
+Cartagena,26/08/2025,16.31
+Bucaramanga,26/08/2025,31.66
+Pereira,26/08/2025,17.37
+Manizales,26/08/2025,15.01
+Santa Marta,26/08/2025,26.2
+Tunja,26/08/2025,24.94
+Bogota,27/08/2025,30.83
+Medellin,27/08/2025,31.5
+Cali,27/08/2025,26.97
+Barranquilla,27/08/2025,23.47
+Cartagena,27/08/2025,16.86
+Bucaramanga,27/08/2025,33.4
+Pereira,27/08/2025,28.6
+Manizales,27/08/2025,15.13
+Santa Marta,27/08/2025,26.34
+Tunja,27/08/2025,22.06
+Bogota,28/08/2025,21.37
+Medellin,28/08/2025,31.66
+Cali,28/08/2025,20.12
+Barranquilla,28/08/2025,22.89
+Cartagena,28/08/2025,17.24
+Bucaramanga,28/08/2025,15.36
+Pereira,28/08/2025,21.53
+Manizales,28/08/2025,15.81
+Santa Marta,28/08/2025,23.82
+Tunja,28/08/2025,25.19
+Bogota,29/08/2025,33.31
+Medellin,29/08/2025,19.32
+Cali,29/08/2025,17.07
+Barranquilla,29/08/2025,30.16
+Cartagena,29/08/2025,26.24
+Bucaramanga,29/08/2025,21.92
+Pereira,29/08/2025,25.35
+Manizales,29/08/2025,16.89
+Santa Marta,29/08/2025,17.32
+Tunja,29/08/2025,17.79
+Bogota,30/08/2025,29.82
+Medellin,30/08/2025,25.58
+Cali,30/08/2025,16.7
+Barranquilla,30/08/2025,15.97
+Cartagena,30/08/2025,19.07
+Bucaramanga,30/08/2025,26.08
+Pereira,30/08/2025,33.84
+Manizales,30/08/2025,25.31
+Santa Marta,30/08/2025,20.81
+Tunja,30/08/2025,33.82
+Bogota,31/08/2025,28.64
+Medellin,31/08/2025,30.55
+Cali,31/08/2025,30.38
+Barranquilla,31/08/2025,33.93
+Cartagena,31/08/2025,18.14
+Bucaramanga,31/08/2025,18.41
+Pereira,31/08/2025,15.56
+Manizales,31/08/2025,25.47
+Santa Marta,31/08/2025,34.67
+Tunja,31/08/2025,29.25
+Bogota,01/09/2025,24.2
+Medellin,01/09/2025,22.12
+Cali,01/09/2025,31.57
+Barranquilla,01/09/2025,26.87
+Cartagena,01/09/2025,32.55
+Bucaramanga,01/09/2025,19.12
+Pereira,01/09/2025,17.77
+Manizales,01/09/2025,25.8
+Santa Marta,01/09/2025,30.26
+Tunja,01/09/2025,17.53
+Bogota,02/09/2025,28.41
+Medellin,02/09/2025,29.65
+Cali,02/09/2025,26.76
+Barranquilla,02/09/2025,29.44
+Cartagena,02/09/2025,32.88
+Bucaramanga,02/09/2025,24.45
+Pereira,02/09/2025,18.58
+Manizales,02/09/2025,19.91
+Santa Marta,02/09/2025,29.78
+Tunja,02/09/2025,19.29
+Bogota,03/09/2025,18.43
+Medellin,03/09/2025,21.14
+Cali,03/09/2025,22.82
+Barranquilla,03/09/2025,26.73
+Cartagena,03/09/2025,33.5
+Bucaramanga,03/09/2025,16.59
+Pereira,03/09/2025,20.69
+Manizales,03/09/2025,31.34
+Santa Marta,03/09/2025,31.46
+Tunja,03/09/2025,25.91
+Bogota,04/09/2025,16.99
+Medellin,04/09/2025,18.21
+Cali,04/09/2025,29.45
+Barranquilla,04/09/2025,30.22
+Cartagena,04/09/2025,25.94
+Bucaramanga,04/09/2025,16.21
+Pereira,04/09/2025,17.89
+Manizales,04/09/2025,15.25
+Santa Marta,04/09/2025,19.67
+Tunja,04/09/2025,26.91
+Bogota,05/09/2025,25.25
+Medellin,05/09/2025,26.91
+Cali,05/09/2025,19.44
+Barranquilla,05/09/2025,21.52
+Cartagena,05/09/2025,18.93
+Bucaramanga,05/09/2025,22.48
+Pereira,05/09/2025,33.51
+Manizales,05/09/2025,27.57
+Santa Marta,05/09/2025,30.39
+Tunja,05/09/2025,23.93
+Bogota,06/09/2025,30.74
+Medellin,06/09/2025,15.99
+Cali,06/09/2025,32.25
+Barranquilla,06/09/2025,26.59
+Cartagena,06/09/2025,34.34
+Bucaramanga,06/09/2025,30.03
+Pereira,06/09/2025,23.37
+Manizales,06/09/2025,28.33
+Santa Marta,06/09/2025,25.57
+Tunja,06/09/2025,23.23
+Bogota,07/09/2025,17.35
+Medellin,07/09/2025,16.39
+Cali,07/09/2025,34.17
+Barranquilla,07/09/2025,30.97
+Cartagena,07/09/2025,32.31
+Bucaramanga,07/09/2025,20.17
+Pereira,07/09/2025,17.38
+Manizales,07/09/2025,29.1
+Santa Marta,07/09/2025,22.57
+Tunja,07/09/2025,24.85
+Bogota,08/09/2025,28.81
+Medellin,08/09/2025,24.55
+Cali,08/09/2025,32.83
+Barranquilla,08/09/2025,21.15
+Cartagena,08/09/2025,24.07
+Bucaramanga,08/09/2025,33.88
+Pereira,08/09/2025,29.2
+Manizales,08/09/2025,24.86
+Santa Marta,08/09/2025,27.65
+Tunja,08/09/2025,26.59
+Bogota,09/09/2025,28.22
+Medellin,09/09/2025,29.0
+Cali,09/09/2025,26.16
+Barranquilla,09/09/2025,18.16
+Cartagena,09/09/2025,33.2
+Bucaramanga,09/09/2025,30.24
+Pereira,09/09/2025,32.85
+Manizales,09/09/2025,32.1
+Santa Marta,09/09/2025,34.74
+Tunja,09/09/2025,25.89
+Bogota,10/09/2025,20.63
+Medellin,10/09/2025,23.14
+Cali,10/09/2025,30.85
+Barranquilla,10/09/2025,21.47
+Cartagena,10/09/2025,20.77
+Bucaramanga,10/09/2025,23.96
+Pereira,10/09/2025,28.68
+Manizales,10/09/2025,31.4
+Santa Marta,10/09/2025,17.09
+Tunja,10/09/2025,19.77
+Bogota,11/09/2025,20.93
+Medellin,11/09/2025,34.21
+Cali,11/09/2025,26.48
+Barranquilla,11/09/2025,21.53
+Cartagena,11/09/2025,22.34
+Bucaramanga,11/09/2025,23.02
+Pereira,11/09/2025,18.92
+Manizales,11/09/2025,22.26
+Santa Marta,11/09/2025,17.76
+Tunja,11/09/2025,24.05
+Bogota,12/09/2025,17.1
+Medellin,12/09/2025,23.12
+Cali,12/09/2025,34.96
+Barranquilla,12/09/2025,16.15
+Cartagena,12/09/2025,18.92
+Bucaramanga,12/09/2025,19.7
+Pereira,12/09/2025,23.33
+Manizales,12/09/2025,23.96
+Santa Marta,12/09/2025,33.81
+Tunja,12/09/2025,30.07
+Bogota,13/09/2025,32.08
+Medellin,13/09/2025,20.55
+Cali,13/09/2025,19.42
+Barranquilla,13/09/2025,31.81
+Cartagena,13/09/2025,21.09
+Bucaramanga,13/09/2025,20.28
+Pereira,13/09/2025,16.15
+Manizales,13/09/2025,26.43
+Santa Marta,13/09/2025,26.26
+Tunja,13/09/2025,26.94
+Bogota,14/09/2025,24.91
+Medellin,14/09/2025,17.84
+Cali,14/09/2025,31.43
+Barranquilla,14/09/2025,15.03
+Cartagena,14/09/2025,34.19
+Bucaramanga,14/09/2025,27.96
+Pereira,14/09/2025,24.31
+Manizales,14/09/2025,15.76
+Santa Marta,14/09/2025,23.56
+Tunja,14/09/2025,31.66
+Bogota,15/09/2025,21.82
+Medellin,15/09/2025,27.39
+Cali,15/09/2025,19.56
+Barranquilla,15/09/2025,18.96
+Cartagena,15/09/2025,26.8
+Bucaramanga,15/09/2025,20.14
+Pereira,15/09/2025,28.93
+Manizales,15/09/2025,20.67
+Santa Marta,15/09/2025,26.81
+Tunja,15/09/2025,22.44
+Bogota,16/09/2025,25.27
+Medellin,16/09/2025,23.84
+Cali,16/09/2025,27.85
+Barranquilla,16/09/2025,23.84
+Cartagena,16/09/2025,19.72
+Bucaramanga,16/09/2025,34.29
+Pereira,16/09/2025,28.11
+Manizales,16/09/2025,16.21
+Santa Marta,16/09/2025,29.26
+Tunja,16/09/2025,32.33
+Bogota,17/09/2025,28.83
+Medellin,17/09/2025,23.38
+Cali,17/09/2025,24.63
+Barranquilla,17/09/2025,32.87
+Cartagena,17/09/2025,23.0
+Bucaramanga,17/09/2025,24.72
+Pereira,17/09/2025,34.85
+Manizales,17/09/2025,23.11
+Santa Marta,17/09/2025,19.32
+Tunja,17/09/2025,29.98
+Bogota,18/09/2025,25.73
+Medellin,18/09/2025,26.97
+Cali,18/09/2025,30.1
+Barranquilla,18/09/2025,29.98
+Cartagena,18/09/2025,34.69
+Bucaramanga,18/09/2025,32.42
+Pereira,18/09/2025,20.01
+Manizales,18/09/2025,34.01
+Santa Marta,18/09/2025,26.03
+Tunja,18/09/2025,17.45
+Bogota,19/09/2025,25.62
+Medellin,19/09/2025,28.43
+Cali,19/09/2025,15.75
+Barranquilla,19/09/2025,28.13
+Cartagena,19/09/2025,27.54
+Bucaramanga,19/09/2025,18.04
+Pereira,19/09/2025,34.43
+Manizales,19/09/2025,32.12
+Santa Marta,19/09/2025,27.46
+Tunja,19/09/2025,21.19
+Bogota,20/09/2025,31.72
+Medellin,20/09/2025,28.68
+Cali,20/09/2025,22.17
+Barranquilla,20/09/2025,32.58
+Cartagena,20/09/2025,19.28
+Bucaramanga,20/09/2025,29.29
+Pereira,20/09/2025,24.1
+Manizales,20/09/2025,15.28
+Santa Marta,20/09/2025,23.78
+Tunja,20/09/2025,17.74
+Bogota,21/09/2025,23.75
+Medellin,21/09/2025,19.31
+Cali,21/09/2025,31.92
+Barranquilla,21/09/2025,30.45
+Cartagena,21/09/2025,30.21
+Bucaramanga,21/09/2025,32.91
+Pereira,21/09/2025,27.09
+Manizales,21/09/2025,32.51
+Santa Marta,21/09/2025,15.24
+Tunja,21/09/2025,23.73
+Bogota,22/09/2025,17.54
+Medellin,22/09/2025,31.28
+Cali,22/09/2025,33.35
+Barranquilla,22/09/2025,16.4
+Cartagena,22/09/2025,17.96
+Bucaramanga,22/09/2025,22.83
+Pereira,22/09/2025,23.79
+Manizales,22/09/2025,24.33
+Santa Marta,22/09/2025,31.65
+Tunja,22/09/2025,21.48
+Bogota,23/09/2025,20.01
+Medellin,23/09/2025,20.65
+Cali,23/09/2025,15.08
+Barranquilla,23/09/2025,25.68
+Cartagena,23/09/2025,32.81
+Bucaramanga,23/09/2025,21.33
+Pereira,23/09/2025,17.49
+Manizales,23/09/2025,16.87
+Santa Marta,23/09/2025,19.61
+Tunja,23/09/2025,20.06
+Bogota,24/09/2025,28.69
+Medellin,24/09/2025,20.39
+Cali,24/09/2025,15.68
+Barranquilla,24/09/2025,23.95
+Cartagena,24/09/2025,28.92
+Bucaramanga,24/09/2025,27.85
+Pereira,24/09/2025,24.58
+Manizales,24/09/2025,29.5
+Santa Marta,24/09/2025,18.83
+Tunja,24/09/2025,26.34
+Bogota,25/09/2025,24.3
+Medellin,25/09/2025,28.61
+Cali,25/09/2025,21.27
+Barranquilla,25/09/2025,25.34
+Cartagena,25/09/2025,33.89
+Bucaramanga,25/09/2025,34.36
+Pereira,25/09/2025,22.95
+Manizales,25/09/2025,24.76
+Santa Marta,25/09/2025,18.5
+Tunja,25/09/2025,17.42
+Bogota,26/09/2025,22.05
+Medellin,26/09/2025,17.55
+Cali,26/09/2025,32.69
+Barranquilla,26/09/2025,25.37
+Cartagena,26/09/2025,17.65
+Bucaramanga,26/09/2025,27.39
+Pereira,26/09/2025,27.29
+Manizales,26/09/2025,33.09
+Santa Marta,26/09/2025,27.11
+Tunja,26/09/2025,29.48
+Bogota,27/09/2025,21.85
+Medellin,27/09/2025,20.41
+Cali,27/09/2025,25.62
+Barranquilla,27/09/2025,18.81
+Cartagena,27/09/2025,32.94
+Bucaramanga,27/09/2025,23.24
+Pereira,27/09/2025,15.16
+Manizales,27/09/2025,27.21
+Santa Marta,27/09/2025,28.55
+Tunja,27/09/2025,19.05
+Bogota,28/09/2025,24.81
+Medellin,28/09/2025,26.21
+Cali,28/09/2025,23.61
+Barranquilla,28/09/2025,28.56
+Cartagena,28/09/2025,27.47
+Bucaramanga,28/09/2025,29.64
+Pereira,28/09/2025,20.05
+Manizales,28/09/2025,23.76
+Santa Marta,28/09/2025,34.33
+Tunja,28/09/2025,29.27
+Bogota,29/09/2025,31.63
+Medellin,29/09/2025,31.44
+Cali,29/09/2025,17.53
+Barranquilla,29/09/2025,33.79
+Cartagena,29/09/2025,27.6
+Bucaramanga,29/09/2025,23.17
+Pereira,29/09/2025,23.64
+Manizales,29/09/2025,19.89
+Santa Marta,29/09/2025,15.57
+Tunja,29/09/2025,27.34
+Bogota,30/09/2025,33.42
+Medellin,30/09/2025,26.94
+Cali,30/09/2025,29.65
+Barranquilla,30/09/2025,33.85
+Cartagena,30/09/2025,34.71
+Bucaramanga,30/09/2025,17.32
+Pereira,30/09/2025,24.1
+Manizales,30/09/2025,24.37
+Santa Marta,30/09/2025,17.01
+Tunja,30/09/2025,17.71
+Bogota,01/10/2025,26.16
+Medellin,01/10/2025,16.68
+Cali,01/10/2025,25.46
+Barranquilla,01/10/2025,31.4
+Cartagena,01/10/2025,15.37
+Bucaramanga,01/10/2025,34.87
+Pereira,01/10/2025,20.63
+Manizales,01/10/2025,33.01
+Santa Marta,01/10/2025,21.54
+Tunja,01/10/2025,21.79
+Bogota,02/10/2025,28.9
+Medellin,02/10/2025,34.27
+Cali,02/10/2025,30.74
+Barranquilla,02/10/2025,33.65
+Cartagena,02/10/2025,29.6
+Bucaramanga,02/10/2025,25.6
+Pereira,02/10/2025,24.09
+Manizales,02/10/2025,29.43
+Santa Marta,02/10/2025,15.77
+Tunja,02/10/2025,26.34
+Bogota,03/10/2025,29.91
+Medellin,03/10/2025,27.54
+Cali,03/10/2025,28.68
+Barranquilla,03/10/2025,27.18
+Cartagena,03/10/2025,21.1
+Bucaramanga,03/10/2025,26.09
+Pereira,03/10/2025,17.93
+Manizales,03/10/2025,30.92
+Santa Marta,03/10/2025,20.05
+Tunja,03/10/2025,18.2
+Bogota,04/10/2025,32.48
+Medellin,04/10/2025,31.92
+Cali,04/10/2025,19.0
+Barranquilla,04/10/2025,31.33
+Cartagena,04/10/2025,34.33
+Bucaramanga,04/10/2025,23.37
+Pereira,04/10/2025,20.6
+Manizales,04/10/2025,31.58
+Santa Marta,04/10/2025,19.57
+Tunja,04/10/2025,32.22
+Bogota,05/10/2025,26.26
+Medellin,05/10/2025,17.09
+Cali,05/10/2025,25.49
+Barranquilla,05/10/2025,30.51
+Cartagena,05/10/2025,22.31
+Bucaramanga,05/10/2025,29.17
+Pereira,05/10/2025,27.17
+Manizales,05/10/2025,17.94
+Santa Marta,05/10/2025,27.57
+Tunja,05/10/2025,33.29
+Bogota,06/10/2025,25.31
+Medellin,06/10/2025,26.3
+Cali,06/10/2025,30.06
+Barranquilla,06/10/2025,15.68
+Cartagena,06/10/2025,30.51
+Bucaramanga,06/10/2025,25.32
+Pereira,06/10/2025,24.75
+Manizales,06/10/2025,33.63
+Santa Marta,06/10/2025,19.48
+Tunja,06/10/2025,25.21
+Bogota,07/10/2025,20.95
+Medellin,07/10/2025,32.35
+Cali,07/10/2025,23.18
+Barranquilla,07/10/2025,25.43
+Cartagena,07/10/2025,21.86
+Bucaramanga,07/10/2025,28.77
+Pereira,07/10/2025,22.6
+Manizales,07/10/2025,31.08
+Santa Marta,07/10/2025,16.75
+Tunja,07/10/2025,33.6
+Bogota,08/10/2025,23.93
+Medellin,08/10/2025,30.97
+Cali,08/10/2025,34.45
+Barranquilla,08/10/2025,25.99
+Cartagena,08/10/2025,31.8
+Bucaramanga,08/10/2025,21.26
+Pereira,08/10/2025,32.43
+Manizales,08/10/2025,28.38
+Santa Marta,08/10/2025,29.23
+Tunja,08/10/2025,28.64
+Bogota,09/10/2025,21.46
+Medellin,09/10/2025,34.5
+Cali,09/10/2025,31.34
+Barranquilla,09/10/2025,31.16
+Cartagena,09/10/2025,21.89
+Bucaramanga,09/10/2025,18.25
+Pereira,09/10/2025,26.53
+Manizales,09/10/2025,16.19
+Santa Marta,09/10/2025,34.75
+Tunja,09/10/2025,27.58
+Bogota,10/10/2025,27.42
+Medellin,10/10/2025,31.28
+Cali,10/10/2025,18.6
+Barranquilla,10/10/2025,23.89
+Cartagena,10/10/2025,23.87
+Bucaramanga,10/10/2025,18.96
+Pereira,10/10/2025,24.66
+Manizales,10/10/2025,24.44
+Santa Marta,10/10/2025,30.87
+Tunja,10/10/2025,29.73
+Bogota,11/10/2025,15.89
+Medellin,11/10/2025,26.14
+Cali,11/10/2025,27.07
+Barranquilla,11/10/2025,29.34
+Cartagena,11/10/2025,30.35
+Bucaramanga,11/10/2025,31.44
+Pereira,11/10/2025,33.23
+Manizales,11/10/2025,23.02
+Santa Marta,11/10/2025,18.21
+Tunja,11/10/2025,28.12
+Bogota,12/10/2025,22.84
+Medellin,12/10/2025,34.72
+Cali,12/10/2025,17.48
+Barranquilla,12/10/2025,23.54
+Cartagena,12/10/2025,25.2
+Bucaramanga,12/10/2025,16.95
+Pereira,12/10/2025,34.39
+Manizales,12/10/2025,30.79
+Santa Marta,12/10/2025,24.48
+Tunja,12/10/2025,17.07
+Bogota,13/10/2025,22.91
+Medellin,13/10/2025,20.91
+Cali,13/10/2025,26.2
+Barranquilla,13/10/2025,19.39
+Cartagena,13/10/2025,25.67
+Bucaramanga,13/10/2025,32.89
+Pereira,13/10/2025,28.6
+Manizales,13/10/2025,17.49
+Santa Marta,13/10/2025,29.66
+Tunja,13/10/2025,23.15
+Bogota,14/10/2025,32.43
+Medellin,14/10/2025,34.81
+Cali,14/10/2025,22.14
+Barranquilla,14/10/2025,18.8
+Cartagena,14/10/2025,21.44
+Bucaramanga,14/10/2025,30.56
+Pereira,14/10/2025,28.71
+Manizales,14/10/2025,30.31
+Santa Marta,14/10/2025,23.59
+Tunja,14/10/2025,25.85
+Bogota,15/10/2025,18.33
+Medellin,15/10/2025,24.69
+Cali,15/10/2025,30.23
+Barranquilla,15/10/2025,29.27
+Cartagena,15/10/2025,22.82
+Bucaramanga,15/10/2025,20.5
+Pereira,15/10/2025,26.12
+Manizales,15/10/2025,30.72
+Santa Marta,15/10/2025,34.11
+Tunja,15/10/2025,24.78
+Bogota,16/10/2025,34.24
+Medellin,16/10/2025,27.47
+Cali,16/10/2025,25.85
+Barranquilla,16/10/2025,17.83
+Cartagena,16/10/2025,26.1
+Bucaramanga,16/10/2025,18.09
+Pereira,16/10/2025,27.72
+Manizales,16/10/2025,28.18
+Santa Marta,16/10/2025,34.74
+Tunja,16/10/2025,31.8
+Bogota,17/10/2025,16.3
+Medellin,17/10/2025,19.21
+Cali,17/10/2025,16.83
+Barranquilla,17/10/2025,25.58
+Cartagena,17/10/2025,25.41
+Bucaramanga,17/10/2025,16.95
+Pereira,17/10/2025,30.99
+Manizales,17/10/2025,21.83
+Santa Marta,17/10/2025,25.72
+Tunja,17/10/2025,28.09
+Bogota,18/10/2025,16.99
+Medellin,18/10/2025,32.46
+Cali,18/10/2025,22.05
+Barranquilla,18/10/2025,19.96
+Cartagena,18/10/2025,25.92
+Bucaramanga,18/10/2025,15.02
+Pereira,18/10/2025,24.38
+Manizales,18/10/2025,26.85
+Santa Marta,18/10/2025,22.72
+Tunja,18/10/2025,19.87
+Bogota,19/10/2025,30.66
+Medellin,19/10/2025,18.79
+Cali,19/10/2025,26.72
+Barranquilla,19/10/2025,25.83
+Cartagena,19/10/2025,28.86
+Bucaramanga,19/10/2025,19.2
+Pereira,19/10/2025,23.33
+Manizales,19/10/2025,24.8
+Santa Marta,19/10/2025,22.45
+Tunja,19/10/2025,20.39
+Bogota,20/10/2025,24.84
+Medellin,20/10/2025,20.73
+Cali,20/10/2025,19.72
+Barranquilla,20/10/2025,16.53
+Cartagena,20/10/2025,28.42
+Bucaramanga,20/10/2025,27.51
+Pereira,20/10/2025,30.71
+Manizales,20/10/2025,34.16
+Santa Marta,20/10/2025,22.87
+Tunja,20/10/2025,15.77
+Bogota,21/10/2025,25.55
+Medellin,21/10/2025,30.3
+Cali,21/10/2025,28.22
+Barranquilla,21/10/2025,25.09
+Cartagena,21/10/2025,24.31
+Bucaramanga,21/10/2025,28.67
+Pereira,21/10/2025,21.18
+Manizales,21/10/2025,26.55
+Santa Marta,21/10/2025,17.65
+Tunja,21/10/2025,28.71
+Bogota,22/10/2025,20.97
+Medellin,22/10/2025,15.12
+Cali,22/10/2025,17.48
+Barranquilla,22/10/2025,18.77
+Cartagena,22/10/2025,19.12
+Bucaramanga,22/10/2025,27.3
+Pereira,22/10/2025,17.79
+Manizales,22/10/2025,28.57
+Santa Marta,22/10/2025,25.3
+Tunja,22/10/2025,18.77
+Bogota,23/10/2025,32.98
+Medellin,23/10/2025,22.88
+Cali,23/10/2025,22.28
+Barranquilla,23/10/2025,24.12
+Cartagena,23/10/2025,20.38
+Bucaramanga,23/10/2025,16.52
+Pereira,23/10/2025,22.82
+Manizales,23/10/2025,22.02
+Santa Marta,23/10/2025,34.65
+Tunja,23/10/2025,30.97
+Bogota,24/10/2025,20.46
+Medellin,24/10/2025,21.34
+Cali,24/10/2025,18.19
+Barranquilla,24/10/2025,33.49
+Cartagena,24/10/2025,33.34
+Bucaramanga,24/10/2025,15.99
+Pereira,24/10/2025,28.1
+Manizales,24/10/2025,32.66
+Santa Marta,24/10/2025,32.23
+Tunja,24/10/2025,31.33
+Bogota,25/10/2025,33.11
+Medellin,25/10/2025,31.12
+Cali,25/10/2025,27.74
+Barranquilla,25/10/2025,28.08
+Cartagena,25/10/2025,33.19
+Bucaramanga,25/10/2025,33.91
+Pereira,25/10/2025,19.51
+Manizales,25/10/2025,15.34
+Santa Marta,25/10/2025,21.48
+Tunja,25/10/2025,26.66
+Bogota,26/10/2025,17.12
+Medellin,26/10/2025,27.06
+Cali,26/10/2025,31.5
+Barranquilla,26/10/2025,19.37
+Cartagena,26/10/2025,30.71
+Bucaramanga,26/10/2025,23.59
+Pereira,26/10/2025,26.3
+Manizales,26/10/2025,29.53
+Santa Marta,26/10/2025,27.12
+Tunja,26/10/2025,28.72
+Bogota,27/10/2025,21.37
+Medellin,27/10/2025,15.43
+Cali,27/10/2025,26.5
+Barranquilla,27/10/2025,17.16
+Cartagena,27/10/2025,29.48
+Bucaramanga,27/10/2025,26.39
+Pereira,27/10/2025,18.16
+Manizales,27/10/2025,25.67
+Santa Marta,27/10/2025,15.28
+Tunja,27/10/2025,18.11
+Bogota,28/10/2025,25.29
+Medellin,28/10/2025,29.76
+Cali,28/10/2025,31.17
+Barranquilla,28/10/2025,22.04
+Cartagena,28/10/2025,18.56
+Bucaramanga,28/10/2025,28.5
+Pereira,28/10/2025,26.35
+Manizales,28/10/2025,30.25
+Santa Marta,28/10/2025,22.41
+Tunja,28/10/2025,33.01
+Bogota,29/10/2025,29.36
+Medellin,29/10/2025,26.67
+Cali,29/10/2025,23.01
+Barranquilla,29/10/2025,17.44
+Cartagena,29/10/2025,20.19
+Bucaramanga,29/10/2025,34.83
+Pereira,29/10/2025,29.65
+Manizales,29/10/2025,34.84
+Santa Marta,29/10/2025,20.51
+Tunja,29/10/2025,32.23
+Bogota,30/10/2025,31.21
+Medellin,30/10/2025,16.26
+Cali,30/10/2025,31.62
+Barranquilla,30/10/2025,30.16
+Cartagena,30/10/2025,22.59
+Bucaramanga,30/10/2025,17.03
+Pereira,30/10/2025,18.99
+Manizales,30/10/2025,31.9
+Santa Marta,30/10/2025,28.73
+Tunja,30/10/2025,21.3
+Bogota,31/10/2025,18.92
+Medellin,31/10/2025,25.63
+Cali,31/10/2025,25.17
+Barranquilla,31/10/2025,18.78
+Cartagena,31/10/2025,25.61
+Bucaramanga,31/10/2025,22.67
+Pereira,31/10/2025,25.54
+Manizales,31/10/2025,33.29
+Santa Marta,31/10/2025,17.86
+Tunja,31/10/2025,32.22
+Bogota,01/11/2025,21.78
+Medellin,01/11/2025,20.93
+Cali,01/11/2025,20.72
+Barranquilla,01/11/2025,28.6
+Cartagena,01/11/2025,31.54
+Bucaramanga,01/11/2025,29.26
+Pereira,01/11/2025,18.16
+Manizales,01/11/2025,20.56
+Santa Marta,01/11/2025,21.62
+Tunja,01/11/2025,18.21
+Bogota,02/11/2025,23.66
+Medellin,02/11/2025,27.15
+Cali,02/11/2025,28.79
+Barranquilla,02/11/2025,23.05
+Cartagena,02/11/2025,28.74
+Bucaramanga,02/11/2025,31.47
+Pereira,02/11/2025,16.1
+Manizales,02/11/2025,32.6
+Santa Marta,02/11/2025,20.62
+Tunja,02/11/2025,20.86
+Bogota,03/11/2025,34.43
+Medellin,03/11/2025,21.41
+Cali,03/11/2025,17.02
+Barranquilla,03/11/2025,34.74
+Cartagena,03/11/2025,15.85
+Bucaramanga,03/11/2025,27.56
+Pereira,03/11/2025,32.95
+Manizales,03/11/2025,27.82
+Santa Marta,03/11/2025,27.5
+Tunja,03/11/2025,26.73
+Bogota,04/11/2025,27.02
+Medellin,04/11/2025,23.79
+Cali,04/11/2025,15.67
+Barranquilla,04/11/2025,22.07
+Cartagena,04/11/2025,34.83
+Bucaramanga,04/11/2025,30.13
+Pereira,04/11/2025,24.79
+Manizales,04/11/2025,33.83
+Santa Marta,04/11/2025,18.68
+Tunja,04/11/2025,17.12
+Bogota,05/11/2025,25.5
+Medellin,05/11/2025,18.59
+Cali,05/11/2025,15.42
+Barranquilla,05/11/2025,21.78
+Cartagena,05/11/2025,28.71
+Bucaramanga,05/11/2025,34.17
+Pereira,05/11/2025,31.84
+Manizales,05/11/2025,33.2
+Santa Marta,05/11/2025,26.73
+Tunja,05/11/2025,31.28
+Bogota,06/11/2025,23.97
+Medellin,06/11/2025,22.65
+Cali,06/11/2025,16.68
+Barranquilla,06/11/2025,16.96
+Cartagena,06/11/2025,17.14
+Bucaramanga,06/11/2025,22.33
+Pereira,06/11/2025,18.49
+Manizales,06/11/2025,29.52
+Santa Marta,06/11/2025,18.55
+Tunja,06/11/2025,22.95
+Bogota,07/11/2025,15.71
+Medellin,07/11/2025,32.85
+Cali,07/11/2025,26.17
+Barranquilla,07/11/2025,28.67
+Cartagena,07/11/2025,18.13
+Bucaramanga,07/11/2025,32.2
+Pereira,07/11/2025,28.16
+Manizales,07/11/2025,25.88
+Santa Marta,07/11/2025,15.14
+Tunja,07/11/2025,22.78
+Bogota,08/11/2025,20.77
+Medellin,08/11/2025,20.99
+Cali,08/11/2025,25.3
+Barranquilla,08/11/2025,28.37
+Cartagena,08/11/2025,32.01
+Bucaramanga,08/11/2025,32.39
+Pereira,08/11/2025,29.02
+Manizales,08/11/2025,23.66
+Santa Marta,08/11/2025,20.46
+Tunja,08/11/2025,25.7
+Bogota,09/11/2025,33.85
+Medellin,09/11/2025,17.72
+Cali,09/11/2025,17.02
+Barranquilla,09/11/2025,31.18
+Cartagena,09/11/2025,21.42
+Bucaramanga,09/11/2025,31.65
+Pereira,09/11/2025,25.38
+Manizales,09/11/2025,30.75
+Santa Marta,09/11/2025,16.82
+Tunja,09/11/2025,17.06
+Bogota,10/11/2025,22.8
+Medellin,10/11/2025,31.7
+Cali,10/11/2025,22.6
+Barranquilla,10/11/2025,24.74
+Cartagena,10/11/2025,27.34
+Bucaramanga,10/11/2025,25.13
+Pereira,10/11/2025,18.19
+Manizales,10/11/2025,21.35
+Santa Marta,10/11/2025,16.5
+Tunja,10/11/2025,32.95
+Bogota,11/11/2025,32.12
+Medellin,11/11/2025,19.73
+Cali,11/11/2025,24.83
+Barranquilla,11/11/2025,33.93
+Cartagena,11/11/2025,23.05
+Bucaramanga,11/11/2025,15.51
+Pereira,11/11/2025,30.83
+Manizales,11/11/2025,25.23
+Santa Marta,11/11/2025,22.84
+Tunja,11/11/2025,29.44
+Bogota,12/11/2025,34.78
+Medellin,12/11/2025,29.44
+Cali,12/11/2025,29.99
+Barranquilla,12/11/2025,25.77
+Cartagena,12/11/2025,20.42
+Bucaramanga,12/11/2025,16.79
+Pereira,12/11/2025,21.96
+Manizales,12/11/2025,22.43
+Santa Marta,12/11/2025,21.25
+Tunja,12/11/2025,27.46
+Bogota,13/11/2025,24.51
+Medellin,13/11/2025,20.77
+Cali,13/11/2025,21.73
+Barranquilla,13/11/2025,23.96
+Cartagena,13/11/2025,19.21
+Bucaramanga,13/11/2025,22.76
+Pereira,13/11/2025,33.89
+Manizales,13/11/2025,23.24
+Santa Marta,13/11/2025,23.68
+Tunja,13/11/2025,33.54
+Bogota,14/11/2025,29.01
+Medellin,14/11/2025,16.17
+Cali,14/11/2025,21.35
+Barranquilla,14/11/2025,27.04
+Cartagena,14/11/2025,20.23
+Bucaramanga,14/11/2025,22.3
+Pereira,14/11/2025,17.13
+Manizales,14/11/2025,32.82
+Santa Marta,14/11/2025,30.65
+Tunja,14/11/2025,15.87
+Bogota,15/11/2025,27.74
+Medellin,15/11/2025,22.66
+Cali,15/11/2025,19.32
+Barranquilla,15/11/2025,29.04
+Cartagena,15/11/2025,25.42
+Bucaramanga,15/11/2025,28.55
+Pereira,15/11/2025,17.25
+Manizales,15/11/2025,27.94
+Santa Marta,15/11/2025,24.37
+Tunja,15/11/2025,24.09
+Bogota,16/11/2025,18.72
+Medellin,16/11/2025,33.85
+Cali,16/11/2025,22.59
+Barranquilla,16/11/2025,28.75
+Cartagena,16/11/2025,21.4
+Bucaramanga,16/11/2025,31.46
+Pereira,16/11/2025,29.82
+Manizales,16/11/2025,28.36
+Santa Marta,16/11/2025,31.4
+Tunja,16/11/2025,23.24
+Bogota,17/11/2025,19.96
+Medellin,17/11/2025,31.11
+Cali,17/11/2025,17.96
+Barranquilla,17/11/2025,30.62
+Cartagena,17/11/2025,24.64
+Bucaramanga,17/11/2025,34.57
+Pereira,17/11/2025,31.53
+Manizales,17/11/2025,18.45
+Santa Marta,17/11/2025,34.79
+Tunja,17/11/2025,19.74
+Bogota,18/11/2025,34.54
+Medellin,18/11/2025,24.21
+Cali,18/11/2025,23.84
+Barranquilla,18/11/2025,20.88
+Cartagena,18/11/2025,30.59
+Bucaramanga,18/11/2025,26.15
+Pereira,18/11/2025,27.53
+Manizales,18/11/2025,30.0
+Santa Marta,18/11/2025,25.5
+Tunja,18/11/2025,23.71
+Bogota,19/11/2025,33.15
+Medellin,19/11/2025,28.34
+Cali,19/11/2025,28.01
+Barranquilla,19/11/2025,34.89
+Cartagena,19/11/2025,26.34
+Bucaramanga,19/11/2025,26.45
+Pereira,19/11/2025,23.3
+Manizales,19/11/2025,19.71
+Santa Marta,19/11/2025,33.42
+Tunja,19/11/2025,32.39
+Bogota,20/11/2025,31.37
+Medellin,20/11/2025,20.08
+Cali,20/11/2025,18.19
+Barranquilla,20/11/2025,27.29
+Cartagena,20/11/2025,17.68
+Bucaramanga,20/11/2025,17.42
+Pereira,20/11/2025,32.41
+Manizales,20/11/2025,31.05
+Santa Marta,20/11/2025,18.57
+Tunja,20/11/2025,26.52
+Bogota,21/11/2025,24.96
+Medellin,21/11/2025,15.68
+Cali,21/11/2025,24.96
+Barranquilla,21/11/2025,15.74
+Cartagena,21/11/2025,30.21
+Bucaramanga,21/11/2025,25.64
+Pereira,21/11/2025,24.99
+Manizales,21/11/2025,27.09
+Santa Marta,21/11/2025,29.14
+Tunja,21/11/2025,15.56
+Bogota,22/11/2025,29.41
+Medellin,22/11/2025,30.47
+Cali,22/11/2025,22.44
+Barranquilla,22/11/2025,17.34
+Cartagena,22/11/2025,19.06
+Bucaramanga,22/11/2025,26.69
+Pereira,22/11/2025,16.44
+Manizales,22/11/2025,29.37
+Santa Marta,22/11/2025,21.46
+Tunja,22/11/2025,34.7
+Bogota,23/11/2025,20.39
+Medellin,23/11/2025,29.97
+Cali,23/11/2025,31.45
+Barranquilla,23/11/2025,17.86
+Cartagena,23/11/2025,34.92
+Bucaramanga,23/11/2025,19.88
+Pereira,23/11/2025,28.88
+Manizales,23/11/2025,20.39
+Santa Marta,23/11/2025,29.23
+Tunja,23/11/2025,25.49
+Bogota,24/11/2025,30.6
+Medellin,24/11/2025,25.45
+Cali,24/11/2025,31.85
+Barranquilla,24/11/2025,21.39
+Cartagena,24/11/2025,33.72
+Bucaramanga,24/11/2025,19.53
+Pereira,24/11/2025,33.07
+Manizales,24/11/2025,24.22
+Santa Marta,24/11/2025,32.09
+Tunja,24/11/2025,23.78
+Bogota,25/11/2025,24.33
+Medellin,25/11/2025,21.85
+Cali,25/11/2025,18.96
+Barranquilla,25/11/2025,27.28
+Cartagena,25/11/2025,27.74
+Bucaramanga,25/11/2025,15.22
+Pereira,25/11/2025,20.71
+Manizales,25/11/2025,33.87
+Santa Marta,25/11/2025,33.2
+Tunja,25/11/2025,17.5
+Bogota,26/11/2025,17.19
+Medellin,26/11/2025,16.12
+Cali,26/11/2025,24.15
+Barranquilla,26/11/2025,34.68
+Cartagena,26/11/2025,33.01
+Bucaramanga,26/11/2025,33.22
+Pereira,26/11/2025,29.73
+Manizales,26/11/2025,16.26
+Santa Marta,26/11/2025,32.33
+Tunja,26/11/2025,28.49
+Bogota,27/11/2025,18.24
+Medellin,27/11/2025,34.16
+Cali,27/11/2025,23.48
+Barranquilla,27/11/2025,31.08
+Cartagena,27/11/2025,27.66
+Bucaramanga,27/11/2025,22.89
+Pereira,27/11/2025,25.23
+Manizales,27/11/2025,31.17
+Santa Marta,27/11/2025,19.48
+Tunja,27/11/2025,32.28
+Bogota,28/11/2025,22.69
+Medellin,28/11/2025,28.86
+Cali,28/11/2025,33.22
+Barranquilla,28/11/2025,32.26
+Cartagena,28/11/2025,19.11
+Bucaramanga,28/11/2025,25.7
+Pereira,28/11/2025,26.57
+Manizales,28/11/2025,34.45
+Santa Marta,28/11/2025,25.45
+Tunja,28/11/2025,29.57
+Bogota,29/11/2025,23.39
+Medellin,29/11/2025,33.34
+Cali,29/11/2025,30.23
+Barranquilla,29/11/2025,32.37
+Cartagena,29/11/2025,23.99
+Bucaramanga,29/11/2025,34.95
+Pereira,29/11/2025,16.29
+Manizales,29/11/2025,16.15
+Santa Marta,29/11/2025,18.33
+Tunja,29/11/2025,21.92
+Bogota,30/11/2025,21.75
+Medellin,30/11/2025,24.5
+Cali,30/11/2025,23.59
+Barranquilla,30/11/2025,25.13
+Cartagena,30/11/2025,25.94
+Bucaramanga,30/11/2025,26.47
+Pereira,30/11/2025,31.94
+Manizales,30/11/2025,30.82
+Santa Marta,30/11/2025,15.7
+Tunja,30/11/2025,30.11
+Bogota,01/12/2025,18.76
+Medellin,01/12/2025,18.8
+Cali,01/12/2025,24.92
+Barranquilla,01/12/2025,19.77
+Cartagena,01/12/2025,32.58
+Bucaramanga,01/12/2025,20.7
+Pereira,01/12/2025,34.76
+Manizales,01/12/2025,33.22
+Santa Marta,01/12/2025,17.91
+Tunja,01/12/2025,18.82
+Bogota,02/12/2025,24.09
+Medellin,02/12/2025,16.5
+Cali,02/12/2025,15.68
+Barranquilla,02/12/2025,33.04
+Cartagena,02/12/2025,28.86
+Bucaramanga,02/12/2025,28.33
+Pereira,02/12/2025,34.49
+Manizales,02/12/2025,22.79
+Santa Marta,02/12/2025,28.6
+Tunja,02/12/2025,26.96
+Bogota,03/12/2025,33.35
+Medellin,03/12/2025,33.4
+Cali,03/12/2025,17.53
+Barranquilla,03/12/2025,24.47
+Cartagena,03/12/2025,28.67
+Bucaramanga,03/12/2025,24.42
+Pereira,03/12/2025,24.64
+Manizales,03/12/2025,33.84
+Santa Marta,03/12/2025,20.0
+Tunja,03/12/2025,19.64
+Bogota,04/12/2025,20.43
+Medellin,04/12/2025,27.59
+Cali,04/12/2025,25.81
+Barranquilla,04/12/2025,29.1
+Cartagena,04/12/2025,33.65
+Bucaramanga,04/12/2025,20.64
+Pereira,04/12/2025,34.73
+Manizales,04/12/2025,23.2
+Santa Marta,04/12/2025,21.71
+Tunja,04/12/2025,15.81
+Bogota,05/12/2025,18.72
+Medellin,05/12/2025,23.32
+Cali,05/12/2025,29.72
+Barranquilla,05/12/2025,25.25
+Cartagena,05/12/2025,33.76
+Bucaramanga,05/12/2025,21.66
+Pereira,05/12/2025,31.44
+Manizales,05/12/2025,23.6
+Santa Marta,05/12/2025,21.05
+Tunja,05/12/2025,28.84
+Bogota,06/12/2025,16.82
+Medellin,06/12/2025,23.58
+Cali,06/12/2025,26.22
+Barranquilla,06/12/2025,19.13
+Cartagena,06/12/2025,18.92
+Bucaramanga,06/12/2025,34.44
+Pereira,06/12/2025,23.92
+Manizales,06/12/2025,26.55
+Santa Marta,06/12/2025,21.69
+Tunja,06/12/2025,25.89
+Bogota,07/12/2025,21.09
+Medellin,07/12/2025,16.27
+Cali,07/12/2025,34.87
+Barranquilla,07/12/2025,21.0
+Cartagena,07/12/2025,18.6
+Bucaramanga,07/12/2025,35.0
+Pereira,07/12/2025,34.3
+Manizales,07/12/2025,32.23
+Santa Marta,07/12/2025,18.92
+Tunja,07/12/2025,22.79
+Bogota,08/12/2025,17.44
+Medellin,08/12/2025,25.42
+Cali,08/12/2025,23.75
+Barranquilla,08/12/2025,21.96
+Cartagena,08/12/2025,29.97
+Bucaramanga,08/12/2025,25.83
+Pereira,08/12/2025,18.3
+Manizales,08/12/2025,33.3
+Santa Marta,08/12/2025,34.19
+Tunja,08/12/2025,32.26
+Bogota,09/12/2025,23.62
+Medellin,09/12/2025,22.18
+Cali,09/12/2025,20.42
+Barranquilla,09/12/2025,19.24
+Cartagena,09/12/2025,21.89
+Bucaramanga,09/12/2025,18.07
+Pereira,09/12/2025,30.08
+Manizales,09/12/2025,22.26
+Santa Marta,09/12/2025,20.35
+Tunja,09/12/2025,19.44
+Bogota,10/12/2025,30.28
+Medellin,10/12/2025,18.16
+Cali,10/12/2025,29.71
+Barranquilla,10/12/2025,23.33
+Cartagena,10/12/2025,27.2
+Bucaramanga,10/12/2025,29.12
+Pereira,10/12/2025,15.24
+Manizales,10/12/2025,15.2
+Santa Marta,10/12/2025,26.84
+Tunja,10/12/2025,31.66
+Bogota,11/12/2025,23.73
+Medellin,11/12/2025,27.47
+Cali,11/12/2025,30.58
+Barranquilla,11/12/2025,31.15
+Cartagena,11/12/2025,21.87
+Bucaramanga,11/12/2025,22.18
+Pereira,11/12/2025,19.17
+Manizales,11/12/2025,15.84
+Santa Marta,11/12/2025,27.66
+Tunja,11/12/2025,30.65
+Bogota,12/12/2025,27.49
+Medellin,12/12/2025,23.58
+Cali,12/12/2025,29.57
+Barranquilla,12/12/2025,20.92
+Cartagena,12/12/2025,26.03
+Bucaramanga,12/12/2025,33.71
+Pereira,12/12/2025,33.96
+Manizales,12/12/2025,30.27
+Santa Marta,12/12/2025,31.8
+Tunja,12/12/2025,23.51
+Bogota,13/12/2025,21.03
+Medellin,13/12/2025,26.62
+Cali,13/12/2025,16.1
+Barranquilla,13/12/2025,15.75
+Cartagena,13/12/2025,20.19
+Bucaramanga,13/12/2025,17.28
+Pereira,13/12/2025,25.6
+Manizales,13/12/2025,29.25
+Santa Marta,13/12/2025,18.2
+Tunja,13/12/2025,34.52
+Bogota,14/12/2025,28.55
+Medellin,14/12/2025,25.4
+Cali,14/12/2025,25.51
+Barranquilla,14/12/2025,25.03
+Cartagena,14/12/2025,30.43
+Bucaramanga,14/12/2025,31.15
+Pereira,14/12/2025,29.54
+Manizales,14/12/2025,34.4
+Santa Marta,14/12/2025,30.46
+Tunja,14/12/2025,23.25
+Bogota,15/12/2025,28.25
+Medellin,15/12/2025,18.92
+Cali,15/12/2025,18.09
+Barranquilla,15/12/2025,21.48
+Cartagena,15/12/2025,23.86
+Bucaramanga,15/12/2025,24.12
+Pereira,15/12/2025,22.3
+Manizales,15/12/2025,28.88
+Santa Marta,15/12/2025,20.82
+Tunja,15/12/2025,33.97
+Bogota,16/12/2025,27.04
+Medellin,16/12/2025,29.13
+Cali,16/12/2025,21.32
+Barranquilla,16/12/2025,32.74
+Cartagena,16/12/2025,18.71
+Bucaramanga,16/12/2025,17.47
+Pereira,16/12/2025,28.08
+Manizales,16/12/2025,32.05
+Santa Marta,16/12/2025,31.43
+Tunja,16/12/2025,27.88
+Bogota,17/12/2025,17.62
+Medellin,17/12/2025,32.05
+Cali,17/12/2025,26.56
+Barranquilla,17/12/2025,15.1
+Cartagena,17/12/2025,24.85
+Bucaramanga,17/12/2025,15.91
+Pereira,17/12/2025,34.83
+Manizales,17/12/2025,21.6
+Santa Marta,17/12/2025,16.16
+Tunja,17/12/2025,21.58
+Bogota,18/12/2025,20.45
+Medellin,18/12/2025,15.83
+Cali,18/12/2025,28.31
+Barranquilla,18/12/2025,27.59
+Cartagena,18/12/2025,15.91
+Bucaramanga,18/12/2025,17.64
+Pereira,18/12/2025,18.23
+Manizales,18/12/2025,27.72
+Santa Marta,18/12/2025,31.08
+Tunja,18/12/2025,20.23
+Bogota,19/12/2025,33.64
+Medellin,19/12/2025,24.85
+Cali,19/12/2025,17.27
+Barranquilla,19/12/2025,26.39
+Cartagena,19/12/2025,28.89
+Bucaramanga,19/12/2025,18.82
+Pereira,19/12/2025,32.32
+Manizales,19/12/2025,30.32
+Santa Marta,19/12/2025,16.67
+Tunja,19/12/2025,30.77
+Bogota,20/12/2025,34.98
+Medellin,20/12/2025,29.79
+Cali,20/12/2025,23.76
+Barranquilla,20/12/2025,30.35
+Cartagena,20/12/2025,25.12
+Bucaramanga,20/12/2025,26.9
+Pereira,20/12/2025,26.03
+Manizales,20/12/2025,19.09
+Santa Marta,20/12/2025,26.33
+Tunja,20/12/2025,32.98
+Bogota,21/12/2025,22.82
+Medellin,21/12/2025,22.76
+Cali,21/12/2025,34.92
+Barranquilla,21/12/2025,16.82
+Cartagena,21/12/2025,23.66
+Bucaramanga,21/12/2025,26.15
+Pereira,21/12/2025,16.34
+Manizales,21/12/2025,22.41
+Santa Marta,21/12/2025,15.96
+Tunja,21/12/2025,21.59
+Bogota,22/12/2025,19.9
+Medellin,22/12/2025,24.9
+Cali,22/12/2025,26.21
+Barranquilla,22/12/2025,18.04
+Cartagena,22/12/2025,24.95
+Bucaramanga,22/12/2025,28.74
+Pereira,22/12/2025,30.92
+Manizales,22/12/2025,28.97
+Santa Marta,22/12/2025,30.29
+Tunja,22/12/2025,21.74
+Bogota,23/12/2025,18.21
+Medellin,23/12/2025,33.76
+Cali,23/12/2025,31.76
+Barranquilla,23/12/2025,16.41
+Cartagena,23/12/2025,28.46
+Bucaramanga,23/12/2025,23.28
+Pereira,23/12/2025,25.34
+Manizales,23/12/2025,21.09
+Santa Marta,23/12/2025,30.19
+Tunja,23/12/2025,29.68
+Bogota,24/12/2025,32.99
+Medellin,24/12/2025,20.36
+Cali,24/12/2025,33.15
+Barranquilla,24/12/2025,15.41
+Cartagena,24/12/2025,15.1
+Bucaramanga,24/12/2025,31.41
+Pereira,24/12/2025,30.49
+Manizales,24/12/2025,29.12
+Santa Marta,24/12/2025,22.29
+Tunja,24/12/2025,21.57
+Bogota,25/12/2025,21.8
+Medellin,25/12/2025,25.22
+Cali,25/12/2025,29.45
+Barranquilla,25/12/2025,16.78
+Cartagena,25/12/2025,16.5
+Bucaramanga,25/12/2025,15.64
+Pereira,25/12/2025,16.68
+Manizales,25/12/2025,28.86
+Santa Marta,25/12/2025,32.12
+Tunja,25/12/2025,34.57
+Bogota,26/12/2025,22.49
+Medellin,26/12/2025,26.89
+Cali,26/12/2025,18.4
+Barranquilla,26/12/2025,20.3
+Cartagena,26/12/2025,29.79
+Bucaramanga,26/12/2025,26.94
+Pereira,26/12/2025,21.33
+Manizales,26/12/2025,21.07
+Santa Marta,26/12/2025,26.27
+Tunja,26/12/2025,25.92
+Bogota,27/12/2025,24.32
+Medellin,27/12/2025,29.54
+Cali,27/12/2025,18.14
+Barranquilla,27/12/2025,15.23
+Cartagena,27/12/2025,19.97
+Bucaramanga,27/12/2025,15.46
+Pereira,27/12/2025,31.14
+Manizales,27/12/2025,16.93
+Santa Marta,27/12/2025,19.26
+Tunja,27/12/2025,27.56
+Bogota,28/12/2025,18.14
+Medellin,28/12/2025,30.11
+Cali,28/12/2025,31.81
+Barranquilla,28/12/2025,19.02
+Cartagena,28/12/2025,23.79
+Bucaramanga,28/12/2025,28.7
+Pereira,28/12/2025,26.59
+Manizales,28/12/2025,23.74
+Santa Marta,28/12/2025,31.69
+Tunja,28/12/2025,20.18
+Bogota,29/12/2025,26.64
+Medellin,29/12/2025,20.63
+Cali,29/12/2025,19.24
+Barranquilla,29/12/2025,16.19
+Cartagena,29/12/2025,31.96
+Bucaramanga,29/12/2025,31.11
+Pereira,29/12/2025,15.49
+Manizales,29/12/2025,34.44
+Santa Marta,29/12/2025,26.81
+Tunja,29/12/2025,19.68
+Bogota,30/12/2025,33.04
+Medellin,30/12/2025,31.1
+Cali,30/12/2025,15.91
+Barranquilla,30/12/2025,30.22
+Cartagena,30/12/2025,27.95
+Bucaramanga,30/12/2025,25.61
+Pereira,30/12/2025,17.41
+Manizales,30/12/2025,26.05
+Santa Marta,30/12/2025,17.43
+Tunja,30/12/2025,31.47
+Bogota,31/12/2025,25.22
+Medellin,31/12/2025,15.09
+Cali,31/12/2025,28.64
+Barranquilla,31/12/2025,32.95
+Cartagena,31/12/2025,29.14
+Bucaramanga,31/12/2025,33.33
+Pereira,31/12/2025,32.48
+Manizales,31/12/2025,16.1
+Santa Marta,31/12/2025,24.05
+Tunja,31/12/2025,25.74

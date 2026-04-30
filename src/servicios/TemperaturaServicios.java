@@ -9,10 +9,11 @@ import modelo.ControlTemperatura;
 
 public class TemperaturaServicios {
 
-        // 🔹 Promedio por ciudad en rango de fechas
-    public static Map<String, Double> promedioPorCiudad(List<ControlTemperatura> datos,
-                                                         LocalDate inicio,
-                                                         LocalDate fin) {
+    // Promedio por ciudad en rango de fechas
+    public static Map<String, Double> promedioPorCiudad(
+            List<ControlTemperatura> datos,
+            LocalDate inicio,
+            LocalDate fin) {
 
         return datos.stream()
                 .filter(d -> !d.getFecha().isBefore(inicio) && !d.getFecha().isAfter(fin))
@@ -22,9 +23,10 @@ public class TemperaturaServicios {
                 ));
     }
 
-    // 🔹 Ciudad más caliente en una fecha
-    public static ControlTemperatura ciudadMasCaliente(List<ControlTemperatura> datos,
-                                                        LocalDate fecha) {
+    // Ciudad más caliente en una fecha
+    public static ControlTemperatura ciudadMasCaliente(
+            List<ControlTemperatura> datos,
+            LocalDate fecha) {
 
         return datos.stream()
                 .filter(d -> d.getFecha().equals(fecha))
@@ -32,9 +34,10 @@ public class TemperaturaServicios {
                 .orElse(null);
     }
 
-    // 🔹 Ciudad más fría en una fecha
-    public static ControlTemperatura ciudadMasFria(List<ControlTemperatura> datos,
-                                                   LocalDate fecha) {
+    // Ciudad más fría en una fecha
+    public static ControlTemperatura ciudadMasFria(
+            List<ControlTemperatura> datos,
+            LocalDate fecha) {
 
         return datos.stream()
                 .filter(d -> d.getFecha().equals(fecha))
